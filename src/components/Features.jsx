@@ -20,7 +20,7 @@ function MockAds() {
             src={productImgDesktop}
             srcSet={`${productImgDesktop} 323w, ${productImg} 566w`}
             sizes="(max-width: 768px) 323px, 323px"
-            alt="Platinum Zenith portfolio - profesionalna fotografija proizvoda za e-commerce"
+            alt="AI Vesti portfolio - profesionalna fotografija proizvoda za e-commerce"
             className="absolute inset-0 w-full h-full object-cover"
             loading="lazy"
             decoding="async"

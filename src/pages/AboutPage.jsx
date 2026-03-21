@@ -7,7 +7,7 @@ import BottomCTA from '../components/BottomCTA'
 
 const heroHomeDark = `${import.meta.env.BASE_URL}hero-home-dark.webp`
 const heroHomeLight = `${import.meta.env.BASE_URL}hero-home-light.webp`
-const SITE_URL = 'https://platinumzenith.com'
+const SITE_URL = 'https://aivesti.rs'
 
 export default function AboutPage() {
   const [openItem, setOpenItem] = useState(null)
@@ -19,9 +19,9 @@ export default function AboutPage() {
         '@type': 'AboutPage',
         '@id': `${SITE_URL}/o-nama#webpage`,
         url: `${SITE_URL}/o-nama`,
-        name: 'O nama | Platinum Zenith',
+        name: 'O nama | AI Vesti',
         inLanguage: 'sr-RS',
-        description: 'Priča o nastanku Platinum Zenith agencije, modelu saradnje i rezultatima sa klijentima.',
+        description: 'Priča o nastanku AI Vesti agencije, modelu saradnje i rezultatima sa klijentima.',
         isPartOf: { '@id': `${SITE_URL}#website` },
         about: { '@id': `${SITE_URL}#organization` },
         breadcrumb: { '@id': `${SITE_URL}/o-nama#breadcrumb` },
@@ -72,7 +72,7 @@ export default function AboutPage() {
 
   return (
     <>
-      <PageMeta title="O Nama" description="Upoznajte Platinum Zenith — agenciju koja je nastala iz stvarnog biznisa, ne iz ucionice. Revenue share model, dokazani rezultati i tim koji razume vase izazove." />
+      <PageMeta title="O Nama" description="Upoznajte AI Vesti — agenciju koja je nastala iz stvarnog biznisa, ne iz ucionice. Revenue share model, dokazani rezultati i tim koji razume vase izazove." />
       {/* ─── Hero ─── */}
       <section className="relative min-h-[85vh] flex flex-col items-center text-center pt-[160px] md:pt-[220px] pb-[60px] px-4 md:px-8 overflow-hidden">
         <div className="absolute inset-0 z-0">
@@ -89,7 +89,7 @@ export default function AboutPage() {
             Od internog tima do<br className="hidden md:inline" /> najjače agencije na Balkanu
           </h1>
           <p className="hero-enter hero-enter-d2 text-[14px] md:text-[15px] font-normal leading-[22px] md:leading-[26px] tracking-[-0.15px] text-black text-center mb-6 md:mb-8 max-w-[620px] mx-auto px-6 md:px-2">
-            Platinum Zenith je nastao iz potrebe, ne iz ambicije da budemo agencija.
+            AI Vesti je nastao iz potrebe, ne iz ambicije da budemo agencija.
             Napravili smo tim koji je trebao da pomogne našim biznisima da dominiraju.
             Rezultati su bili toliko dobri da su drugi počeli da traže istu pomoć.
           </p>
@@ -112,7 +112,7 @@ export default function AboutPage() {
           <div className="space-y-6">
             <Reveal delay={40}>
               <p className="text-[16px] md:text-[18px] text-ink leading-[28px] md:leading-[32px]">
-                Platinum Zenith nije nastao kao agencija. Nastao je kao interni marketing tim firme Platinum Truffles DOO iz Zrenjanina. Aleksandar, CEO firme, trebao je tim čiji je jedini posao bio da donese kupce i poveća prodaju.
+                AI Vesti nije nastao kao agencija. Nastao je kao interni marketing tim firme Platinum Truffles DOO iz Zrenjanina. Aleksandar, CEO firme, trebao je tim čiji je jedini posao bio da donese kupce i poveća prodaju.
               </p>
             </Reveal>
 
@@ -130,7 +130,7 @@ export default function AboutPage() {
 
             <Reveal delay={160}>
               <p className="text-[16px] md:text-[18px] text-ink leading-[28px] md:leading-[32px]">
-                Posle ekspanzije i rigorozne regrutacije novih članova, Platinum Zenith je zvanično počeo da operiše kao poseban entitet. Ali kultura je ostala ista: mali broj klijenata, potpuna posvećenost svakom projektu, i jedno prosto pravilo. Naš posao je da firme sa kojima sarađujemo rastu. I da mi rastemo sa njima.
+                Posle ekspanzije i rigorozne regrutacije novih članova, AI Vesti je zvanično počeo da operiše kao poseban entitet. Ali kultura je ostala ista: mali broj klijenata, potpuna posvećenost svakom projektu, i jedno prosto pravilo. Naš posao je da firme sa kojima sarađujemo rastu. I da mi rastemo sa njima.
               </p>
             </Reveal>
           </div>
@@ -194,7 +194,7 @@ export default function AboutPage() {
                     <span className="text-[24px] text-ink-2">vs</span>
                   </div>
                   <div>
-                    <div className="text-[13px] text-ink-2 uppercase tracking-wider mb-2">Platinum Zenith</div>
+                    <div className="text-[13px] text-ink-2 uppercase tracking-wider mb-2">AI Vesti</div>
                     <div className="text-[17px] text-ink font-medium">Revenue share</div>
                     <p className="text-[13px] text-ink-2 mt-1">Zarađujemo samo kad vi zarađujete</p>
                   </div>

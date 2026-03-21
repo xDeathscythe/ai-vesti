@@ -44,7 +44,7 @@ const columns = [
     { title: 'Popularno', links: ['Google Ads cena', 'Instagram reklame cena', 'Izrada sajta cena', 'SEO optimizacija cena'] },
   ],
   [
-    { title: 'Kontakt', links: ['aleksandar@platinumzenith.com', '+381 66 816 8929', 'Ruže Šulman 19, Zrenjanin'] },
+    { title: 'Kontakt', links: ['aleksandar@aivesti.rs', '+381 66 816 8929', 'Ruže Šulman 19, Zrenjanin'] },
     { title: 'Legal', links: ['Uslovi kupovine', 'Način plaćanja', 'Dostava', 'Uslovi korišćenja', 'Politika privatnosti'] },
   ],
 ]
@@ -136,7 +136,7 @@ export default function Footer() {
       </div>
       <div className="flex flex-col md:flex-row items-center justify-between px-5 md:px-[70px] py-5 md:py-6 border-t border-edge max-w-[1440px] mx-auto gap-2">
         <Link to="/" className="text-[16px] md:text-[18px] font-bold text-ink tracking-tight hover:opacity-80">PLATINUM ZENITH</Link>
-        <span className="text-[12px] md:text-[14px] font-medium text-ink-2">© 2024-2026 Platinum Zenith. Sva prava zadržana.</span>
+        <span className="text-[12px] md:text-[14px] font-medium text-ink-2">© 2024-2026 AI Vesti. Sva prava zadržana.</span>
       </div>
     </footer>
   )

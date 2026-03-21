@@ -12,8 +12,8 @@ const faqData = [
     category: 'Opšte',
     questions: [
       {
-        q: 'Šta je Platinum Zenith i čime se bavite?',
-        a: 'Platinum Zenith je digitalna agencija fokusirana na jedno: da vam dovedemo više klijenata koji su spremni da plate. Bavimo se digitalnim marketingom, web dizajnom, CRO optimizacijom, poslovnim savetovanjem i društvenim mrežama.'
+        q: 'Šta je AI Vesti i čime se bavite?',
+        a: 'AI Vesti je digitalna agencija fokusirana na jedno: da vam dovedemo više klijenata koji su spremni da plate. Bavimo se digitalnim marketingom, web dizajnom, CRO optimizacijom, poslovnim savetovanjem i društvenim mrežama.'
       },
       {
         q: 'Za koje industrije radite?',

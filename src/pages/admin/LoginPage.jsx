@@ -35,7 +35,7 @@ export default function LoginPage() {
     <AnimatedCharactersLoginPage
       onAuthenticate={handleAuthenticate}
       title="Dobrodošli nazad"
-      subtitle="Prijava u Platinum Zenith backend"
+      subtitle="Prijava u AI Vesti backend"
     />
   )
 }

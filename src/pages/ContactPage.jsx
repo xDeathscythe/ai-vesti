@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom'
 const heroHomeDark = `${import.meta.env.BASE_URL}hero-home-dark.webp`
 const heroHomeLight = `${import.meta.env.BASE_URL}hero-home-light.webp`
 
-const CAL_LINK = 'platinumzenith/info'
+const CAL_LINK = 'aivesti/info'
 const FORM_ENDPOINT = '/api/kontakt'
 
 function CalInlineEmbed() {
@@ -61,7 +61,7 @@ export default function ContactPage() {
 
   return (
     <>
-    <PageMeta title="Kontakt" description="Zakazite besplatan razgovor sa Platinum Zenith timom. Bez obaveza, bez pritiska. Analiziramo vase poslovanje i predlazemo konkretne korake za rast." />
+    <PageMeta title="Kontakt" description="Zakazite besplatan razgovor sa AI Vesti timom. Bez obaveza, bez pritiska. Analiziramo vase poslovanje i predlazemo konkretne korake za rast." />
     {/* ─── One big hero with aurora + calendar window ─── */}
     <section className="relative flex flex-col items-center text-center pt-[200px] md:pt-[260px] pb-[80px] md:pb-[120px] px-4 md:px-8 overflow-hidden">
       <div className="absolute inset-0 z-0">
@@ -117,7 +117,7 @@ export default function ContactPage() {
           <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.2 }} className="space-y-8">
             <div>
               <div className="text-[13px] text-ink-2 uppercase tracking-wider mb-2">Email</div>
-              <a href="mailto:aleksandar@platinumzenith.com" className="text-[20px] text-ink hover:underline">aleksandar@platinumzenith.com</a>
+              <a href="mailto:aleksandar@aivesti.rs" className="text-[20px] text-ink hover:underline">aleksandar@aivesti.rs</a>
             </div>
             <div>
               <div className="text-[13px] text-ink-2 uppercase tracking-wider mb-2">Telefon</div>

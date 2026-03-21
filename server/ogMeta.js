@@ -10,18 +10,18 @@ import { dirname, join } from 'path'
 const __filename = fileURLToPath(import.meta.url)
 const __dir = dirname(__filename)
 
-const SITE_URL = 'https://platinumzenith.com'
+const SITE_URL = 'https://aivesti.rs'
 const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`
-const DEFAULT_OG_IMAGE_ALT = 'Platinum Zenith - Digitalna agencija iz Zrenjanina'
+const DEFAULT_OG_IMAGE_ALT = 'AI Vesti - Digitalna agencija iz Zrenjanina'
 
 const CORE_ORG_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   '@id': `${SITE_URL}#organization`,
-  name: 'Platinum Zenith',
+  name: 'AI Vesti',
   url: SITE_URL,
   logo: `${SITE_URL}/pz-icon.webp`,
-  email: 'aleksandar@platinumzenith.com',
+  email: 'info@aivesti.rs',
   telephone: '+381668168929',
   areaServed: {
     '@type': 'Country',
@@ -31,7 +31,7 @@ const CORE_ORG_SCHEMA = {
     {
       '@type': 'ContactPoint',
       contactType: 'customer support',
-      email: 'aleksandar@platinumzenith.com',
+      email: 'info@aivesti.rs',
       telephone: '+381668168929',
       availableLanguage: ['sr', 'en'],
       areaServed: 'RS',
@@ -44,10 +44,10 @@ const CORE_LOCAL_BUSINESS_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
   '@id': `${SITE_URL}#localbusiness`,
-  name: 'Platinum Zenith',
+  name: 'AI Vesti',
   url: SITE_URL,
   image: `${SITE_URL}/pz-og.jpg`,
-  email: 'aleksandar@platinumzenith.com',
+  email: 'info@aivesti.rs',
   telephone: '+381668168929',
   priceRange: '€€',
   address: {
@@ -78,7 +78,7 @@ const CORE_LOCAL_BUSINESS_SCHEMA = {
   contactPoint: {
     '@type': 'ContactPoint',
     contactType: 'customer support',
-    email: 'aleksandar@platinumzenith.com',
+    email: 'info@aivesti.rs',
     telephone: '+381668168929',
     availableLanguage: ['sr', 'en'],
     areaServed: 'RS',
@@ -89,7 +89,7 @@ const CORE_LOCAL_BUSINESS_SCHEMA = {
 const HOMEPAGE_WEBSITE_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
-  name: 'Platinum Zenith',
+  name: 'AI Vesti',
   url: SITE_URL,
   inLanguage: 'sr-RS',
   potentialAction: {
@@ -115,19 +115,19 @@ const SERVER_ROUTE_SCHEMAS = {
     url: `${SITE_URL}/alati/roi-kalkulator`,
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
   '/case-studies': {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Studije slučaja | Platinum Zenith',
+    name: 'Studije slučaja | AI Vesti',
     url: `${SITE_URL}/case-studies`,
     inLanguage: 'sr-RS',
     about: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
     mainEntity: {
@@ -175,7 +175,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -191,7 +191,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -207,7 +207,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -223,7 +223,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -239,7 +239,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -257,7 +257,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
     offers: {
@@ -331,7 +331,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
     offers: {
@@ -405,7 +405,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
     offers: {
@@ -458,7 +458,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -474,7 +474,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -490,7 +490,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -506,7 +506,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -522,7 +522,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -538,7 +538,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -554,7 +554,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -570,7 +570,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -586,7 +586,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -602,7 +602,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -618,7 +618,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -634,7 +634,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -650,7 +650,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -666,7 +666,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -682,7 +682,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -698,7 +698,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -714,7 +714,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -730,7 +730,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -746,7 +746,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -762,7 +762,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -778,7 +778,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -794,7 +794,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -810,7 +810,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -826,7 +826,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -842,7 +842,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -858,7 +858,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -874,7 +874,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -890,7 +890,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -906,7 +906,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -922,7 +922,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -938,7 +938,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -954,7 +954,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -970,7 +970,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -986,7 +986,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -1003,7 +1003,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
     offers: {
@@ -1065,7 +1065,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -1081,7 +1081,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -1097,7 +1097,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -1113,7 +1113,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -1129,7 +1129,7 @@ const SERVER_ROUTE_SCHEMAS = {
     },
     provider: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
     },
   },
@@ -1154,293 +1154,293 @@ const INTERNAL_NOINDEX_PATHS = new Set([
 
 const ogMeta = {
   '/': {
-    title: 'Platinum Zenith | Digitalna Agencija | Marketing, Web Design, Consulting',
+    title: 'AI Vesti | Digitalna Agencija | Marketing, Web Design, Consulting',
     description: 'Privucite pažnju i generišite prodaju kroz Zenith sistem za akviziciju klijenata: digitalni marketing, web design i consulting sa merljivim rezultatima.',
   },
   '/web-design': {
-    title: 'Web Design & Izrada Sajta | Platinum Zenith',
+    title: 'Web Design & Izrada Sajta | AI Vesti',
     description: 'Sajtovi koji pretvaraju posetioce u klijente uz mobile-first UX, PageSpeed 95+ i strukturu koja podiže upite, prodaju i dugoročnu SEO vidljivost.',
   },
   '/digitalni-marketing': {
-    title: 'Digitalni Marketing | Zenith Sistem | Platinum Zenith',
+    title: 'Digitalni Marketing | Zenith Sistem | AI Vesti',
     description: 'Meta Ads, Google Ads i TikTok Ads kampanje sa jasnim KPI-jevima, optimizacijom budžeta i sistemom koji donosi predvidljivu akviziciju klijenata.',
   },
   '/consulting': {
-    title: 'Poslovno Savetovanje | Platinum Zenith',
+    title: 'Poslovno Savetovanje | AI Vesti',
     description: 'Biznis konsultacije za vlasnike firmi: audit, strategija rasta i implementacija kroz jasne akcione korake koji uklanjaju uska grla i podižu profit.',
   },
   '/cro': {
-    title: 'CRO Optimizacija Konverzije | Platinum Zenith',
+    title: 'CRO Optimizacija Konverzije | AI Vesti',
     description: 'CRO optimizacija koja diže broj upita i prodaja bez većeg budžeta: heatmap analiza, A/B testovi, UX audit i konkretne iteracije za rast konverzije.',
   },
   '/kontakt': {
-    title: 'Kontakt i Besplatna Konsultacija | Platinum Zenith',
-    description: 'Kontaktirajte Platinum Zenith i zakažite besplatne konsultacije u Zrenjaninu. Pošaljite upit i dobijte konkretan plan rasta za vaš biznis.',
+    title: 'Kontakt i Besplatna Konsultacija | AI Vesti',
+    description: 'Kontaktirajte AI Vesti i zakažite besplatne konsultacije u Zrenjaninu. Pošaljite upit i dobijte konkretan plan rasta za vaš biznis.',
   },
   '/o-nama': {
-    title: 'O Nama i Naš Pristup Rastu Biznisa | Platinum Zenith',
-    description: 'Upoznajte Platinum Zenith tim iz Zrenjanina: digitalni marketing, web design i consulting fokusiran na profitabilan rast i merljive rezultate.',
+    title: 'O Nama i Naš Pristup Rastu Biznisa | AI Vesti',
+    description: 'Upoznajte AI Vesti tim iz Zrenjanina: digitalni marketing, web design i consulting fokusiran na profitabilan rast i merljive rezultate.',
   },
   '/case-studies': {
-    title: 'Case Studies | Rezultati | Platinum Zenith',
+    title: 'Case Studies | Rezultati | AI Vesti',
     description: 'Studije slučaja sa realnim rezultatima klijenata: rast prihoda, niži trošak po kupovini i bolji ROI kroz digitalni marketing, web sajt i CRO optimizaciju.',
   },
   '/uslovi-koriscenja': {
-    title: 'Uslovi Korišćenja | Platinum Zenith',
-    description: 'Pročitajte uslove korišćenja Platinum Zenith usluga, prava i obaveze korisnika, način saradnje, plaćanja i ograničenja odgovornosti.',
+    title: 'Uslovi Korišćenja | AI Vesti',
+    description: 'Pročitajte uslove korišćenja AI Vesti usluga, prava i obaveze korisnika, način saradnje, plaćanja i ograničenja odgovornosti.',
   },
   '/uslovi-kupovine': {
-    title: 'Uslovi Kupovine i Saradnje | Platinum Zenith',
-    description: 'Uslovi kupovine za Platinum Zenith: ugovaranje putem email korespondencije, B2B model saradnje, reklamacije, isporuka i pravila realizacije.',
+    title: 'Uslovi Kupovine i Saradnje | AI Vesti',
+    description: 'Uslovi kupovine za AI Vesti: ugovaranje putem email korespondencije, B2B model saradnje, reklamacije, isporuka i pravila realizacije.',
   },
   '/nacin-placanja': {
-    title: 'Način Plaćanja i Fakturisanje | Platinum Zenith',
-    description: 'Način plaćanja za Platinum Zenith: virmansko plaćanje za pravna lica i izdavanje fakture nakon sklopljenog dogovora putem emaila.',
+    title: 'Način Plaćanja i Fakturisanje | AI Vesti',
+    description: 'Način plaćanja za AI Vesti: virmansko plaćanje za pravna lica i izdavanje fakture nakon sklopljenog dogovora putem emaila.',
   },
   '/dostava': {
-    title: 'Dostava i Rokovi Realizacije | Platinum Zenith',
+    title: 'Dostava i Rokovi Realizacije | AI Vesti',
     description: 'Uslovi dostave i realizacije: isporuka nakon potvrđenog dogovora, rokovi, troškovi i proces za fizičku robu i digitalne usluge.',
   },
   '/politika-privatnosti': {
-    title: 'Politika Privatnosti | Platinum Zenith',
-    description: 'Politika privatnosti Platinum Zenith agencije: kako prikupljamo, obrađujemo i štitimo lične podatke, koja su vaša prava i kako ostvarujete GDPR zaštitu.',
+    title: 'Politika Privatnosti | AI Vesti',
+    description: 'Politika privatnosti AI Vesti agencije: kako prikupljamo, obrađujemo i štitimo lične podatke, koja su vaša prava i kako ostvarujete GDPR zaštitu.',
   },
   '/drustvene-mreze': {
-    title: 'Društvene Mreže | Instagram, Facebook, TikTok, LinkedIn | Platinum Zenith',
+    title: 'Društvene Mreže | Instagram, Facebook, TikTok, LinkedIn | AI Vesti',
     description: 'Instagram, Facebook, TikTok i LinkedIn strategije za firme u Srbiji: content, community i plaćene kampanje koje podižu engagement, upite i prodaju.',
   },
   '/faq': {
-    title: 'Česta Pitanja (FAQ) | Platinum Zenith',
-    description: 'Česta pitanja o saradnji sa Platinum Zenith agencijom: proces rada, cene, rokovi, komunikacija, izveštavanje i merljivi rezultati.',
+    title: 'Česta Pitanja (FAQ) | AI Vesti',
+    description: 'Česta pitanja o saradnji sa AI Vesti agencijom: proces rada, cene, rokovi, komunikacija, izveštavanje i merljivi rezultati.',
   },
   '/blog': {
-    title: 'Blog | Marketing Saveti i Strategije | Platinum Zenith',
+    title: 'Blog | Marketing Saveti i Strategije | AI Vesti',
     description: 'Blog o digitalnom marketingu, prodaji i rastu biznisa: praktične strategije, studije slučaja, SEO i Meta/Google Ads saveti.',
   },
   '/industrije/e-commerce': {
-    title: 'E-Commerce Marketing | Platinum Zenith',
+    title: 'E-Commerce Marketing | AI Vesti',
     description: 'E-commerce marketing sistemi za online prodavnice: Meta Ads, email automatizacija, CRO i retargeting koji povećavaju konverzije i vrednost porudžbine.',
   },
   '/industrije/saas': {
-    title: 'SaaS Marketing za Rast MRR-a | Platinum Zenith',
+    title: 'SaaS Marketing za Rast MRR-a | AI Vesti',
     description: 'SaaS marketing za brži MRR rast: akvizicija korisnika, onboarding, aktivacija, retencija i smanjenje churn-a kroz full-funnel strategiju.',
   },
   '/industrije/lokalni-biznisi': {
-    title: 'Marketing za Lokalne Biznise | Platinum Zenith',
+    title: 'Marketing za Lokalne Biznise | AI Vesti',
     description: 'Marketing za lokalne biznise: Google Business optimizacija, lokalni SEO, oglasi i kampanje koje dovode više poziva i upita.',
   },
   '/industrije/startapovi': {
-    title: 'Marketing za Startapove | Platinum Zenith',
+    title: 'Marketing za Startapove | AI Vesti',
     description: 'Marketing za startapove od validacije ideje do skaliranja: pozicioniranje, akvizicija prvih korisnika i ubrzanje product-market fit-a.',
   },
   '/marketing-agencija-beograd': {
-    title: 'Marketing Agencija za Beograd | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Beograd | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Beograd: SEO, Google Ads, Meta Ads i landing stranice koje povećavaju kvalifikovane upite, uz mesečne izveštaje i jasan ROI po kanalu.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Beograd - SEO i oglasi za rast upita',
   },
   '/seo-optimizacija-cena': {
-    title: 'Koliko Košta SEO Optimizacija u Srbiji 2026 | Cene SEO | Platinum Zenith',
+    title: 'Koliko Košta SEO Optimizacija u Srbiji 2026 | Cene SEO | AI Vesti',
     description: 'Cene SEO optimizacije u Srbiji 2026: koliko košta lokalni SEO, content i link building, koji paket ima smisla po fazi rasta i kako da procenite realan ROI.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'SEO optimizacija cena u Srbiji 2026 - vodič kroz pakete',
   },
   '/marketing-agencija-zrenjanin': {
-    title: 'Marketing Agencija Zrenjanin | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija Zrenjanin | Digitalni Marketing | AI Vesti',
     description: 'Digitalni marketing u Zrenjaninu za lokalne firme: SEO, Google Ads, društvene mreže i optimizacija sajta koja donosi više poziva, upita i prodaja.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Zrenjanin - lokalni rast kroz SEO i oglase',
   },
   '/cene-izrade-sajta': {
-    title: 'Koliko Košta Izrada Sajta u Srbiji 2026 | Cene i Vodič | Platinum Zenith',
+    title: 'Koliko Košta Izrada Sajta u Srbiji 2026 | Cene i Vodič | AI Vesti',
     description: 'Cene izrade sajta u Srbiji 2026: prezentacioni, poslovni i web shop paketi, rokovi isporuke, održavanje i troškovi koji se najčešće prećute u ponudi.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Koliko košta izrada sajta u Srbiji - cenovni vodič 2026',
   },
   '/agencija-vs-freelancer': {
-    title: 'Agencija ili Freelancer? Uporedni Vodič za 2026 | Platinum Zenith',
+    title: 'Agencija ili Freelancer? Uporedni Vodič za 2026 | AI Vesti',
     description: 'Agencija vs freelancer: realno poređenje po ceni, kvalitetu, rokovima i pouzdanosti. Konkretni saveti za firme u Srbiji.',
   },
   '/cene-digitalnog-marketinga': {
-    title: 'Koliko Košta Digitalni Marketing u Srbiji 2026 | Cene i Vodič | Platinum Zenith',
+    title: 'Koliko Košta Digitalni Marketing u Srbiji 2026 | Cene i Vodič | AI Vesti',
     description: 'Cene digitalnog marketinga u Srbiji 2026: mesečni budžeti za SEO, Google Ads i Meta Ads, šta ulazi u agencijski fee i kako da planirate profitabilan rast.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Cene digitalnog marketinga u Srbiji 2026 - pregled usluga',
   },
   '/marketing-agencija-novi-sad': {
-    title: 'Marketing Agencija Novi Sad | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija Novi Sad | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Novi Sad: SEO, Google Ads, Meta kampanje i web optimizacija za stabilan rast upita i prodaje uz transparentno praćenje budžeta.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Novi Sad - SEO i PPC za stabilan rast',
   },
   '/marketing-agencija-nis': {
-    title: 'Marketing Agencija za Nis | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Nis | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Nis: SEO, Google Ads i Meta kampanje koje povecavaju upite i prodaju uz nize troskove akvizicije.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Nis - digitalni marketing za jug Srbije',
   },
   '/marketing-agencija-kragujevac': {
-    title: 'Marketing Agencija za Kragujevac | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Kragujevac | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Kragujevac i Sumadiju: SEO, Google Ads i Meta kampanje za lokalne firme koje zele vise upita i prodaje uz merljiv ROI.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Kragujevac - digitalni marketing za Sumadiju',
   },
   '/marketing-agencija-subotica': {
-    title: 'Marketing Agencija za Suboticu | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Suboticu | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Suboticu i severnu Vojvodinu: SEO, Google Ads i Meta kampanje za lokalne firme koje zele vise upita i prodaje uz merljiv ROI.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Subotica - digitalni marketing za severnu Vojvodinu',
   },
   '/marketing-agencija-pancevo': {
-    title: 'Marketing Agencija za Pancevo | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Pancevo | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Pancevo i juzni Banat: SEO, Google Ads i Meta kampanje za lokalne firme koje zele vise upita i prodaje uz merljiv ROI.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Pancevo - digitalni marketing za juzni Banat',
   },
   '/marketing-agencija-cacak': {
-    title: 'Marketing Agencija za Cacak | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Cacak | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Cacak i Moravicki okrug: SEO, Google Ads i Meta kampanje za lokalne firme koje zele vise upita i prodaje uz merljiv ROI.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Cacak - digitalni marketing za Moravicki okrug',
   },
   '/marketing-agencija-kraljevo': {
-    title: 'Marketing Agencija za Kraljevo | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Kraljevo | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Kraljevo i Raski okrug: SEO, Google Ads i Meta kampanje za lokalne firme koje zele vise upita i prodaje uz merljiv ROI.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Kraljevo - digitalni marketing za Raski okrug',
   },
   '/marketing-agencija-krusevac': {
-    title: 'Marketing Agencija za Krusevac | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Krusevac | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Krusevac i Rasinski okrug: SEO, Google Ads i Meta kampanje za lokalne firme koje zele vise upita i prodaje uz merljiv ROI.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Krusevac - digitalni marketing za Rasinski okrug',
   },
   '/marketing-agencija-leskovac': {
-    title: 'Marketing Agencija za Leskovac | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Leskovac | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Leskovac i Jablanicki okrug: SEO, Google Ads i Meta kampanje za lokalne firme koje zele vise upita i prodaje uz merljiv ROI.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Leskovac - digitalni marketing za Jablanicki okrug',
   },
   '/marketing-agencija-uzice': {
-    title: 'Marketing Agencija za Uzice | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Uzice | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Uzice i Zlatiborski okrug: SEO, Google Ads i kampanje na drustvenim mrezama za lokalne firme i turizam uz merljiv ROI.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Uzice - digitalni marketing za Zlatiborski okrug',
   },
   '/marketing-agencija-valjevo': {
-    title: 'Marketing Agencija za Valjevo | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Valjevo | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Valjevo i Kolubarski okrug: SEO, Google Ads i Meta kampanje za lokalne firme uz merljiv ROI.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Valjevo - digitalni marketing za Kolubarski okrug',
   },
   '/marketing-agencija-novi-pazar': {
-    title: 'Marketing Agencija za Novi Pazar | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Novi Pazar | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Novi Pazar i Raski okrug: SEO, Google Ads i Meta kampanje za tekstilnu industriju, ugostiteljstvo i lokalne firme.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Novi Pazar - digitalni marketing za Raski okrug',
   },
   '/marketing-agencija-sabac': {
-    title: 'Marketing Agencija za Sabac | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Sabac | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Sabac i Macvanski okrug: SEO, Google Ads i Meta kampanje za poljoprivredu, prehrambenu industriju i lokalne firme.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Sabac - digitalni marketing za Macvanski okrug',
   },
   '/marketing-agencija-smederevo': {
-    title: 'Marketing Agencija za Smederevo | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Smederevo | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Smederevo i Podunavski okrug: SEO, Google Ads i Meta kampanje za industriju, usluzni sektor i lokalne firme.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Smederevo - digitalni marketing za Podunavski okrug',
   },
   '/marketing-agencija-sremska-mitrovica': {
-    title: 'Marketing Agencija za Sremsku Mitrovicu | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Sremsku Mitrovicu | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Sremsku Mitrovicu i Sremski okrug: SEO, Google Ads i Meta kampanje za prehrambenu industriju, poljoprivredu i lokalne firme.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Sremska Mitrovica - digitalni marketing za Sremski okrug',
   },
   '/marketing-agencija-vranje': {
-    title: 'Marketing Agencija za Vranje | Digitalni Marketing | Platinum Zenith',
+    title: 'Marketing Agencija za Vranje | Digitalni Marketing | AI Vesti',
     description: 'Marketing agencija za Vranje i Pcinski okrug: SEO, Google Ads i Meta kampanje za tekstilnu industriju, turizam i lokalne firme na jugu Srbije.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Marketing agencija Vranje - digitalni marketing za Pcinski okrug',
   },
     '/marketing-agencija-sombor': {
-      title: 'Marketing Agencija za Sombor | Digitalni Marketing | Platinum Zenith',
+      title: 'Marketing Agencija za Sombor | Digitalni Marketing | AI Vesti',
       description: 'Marketing agencija za Sombor i Zapadnobacki okrug: SEO, Google Ads i Meta kampanje za lokalne firme u zapadnoj Vojvodini.',
       ogImage: `${SITE_URL}/pz-og.jpg`,
       ogImageAlt: 'Marketing agencija Sombor - digitalni marketing za Zapadnobacki okrug',
     },
     '/marketing-agencija-pozarevac': {
-      title: 'Marketing Agencija za Pozarevac | Digitalni Marketing | Platinum Zenith',
+      title: 'Marketing Agencija za Pozarevac | Digitalni Marketing | AI Vesti',
       description: 'Marketing agencija za Pozarevac i Branicevski okrug: SEO, Google Ads i Meta kampanje za lokalne firme u istocnoj Srbiji.',
       ogImage: `${SITE_URL}/pz-og.jpg`,
       ogImageAlt: 'Marketing agencija Pozarevac - digitalni marketing za Branicevski okrug',
     },
     '/marketing-agencija-jagodina': {
-      title: 'Marketing Agencija za Jagodinu | Digitalni Marketing | Platinum Zenith',
+      title: 'Marketing Agencija za Jagodinu | Digitalni Marketing | AI Vesti',
       description: 'Marketing agencija za Jagodinu i Pomoravski okrug: SEO, Google Ads i Meta kampanje za lokalne firme u centralnoj Srbiji.',
       ogImage: `${SITE_URL}/pz-og.jpg`,
       ogImageAlt: 'Marketing agencija Jagodina - digitalni marketing za Pomoravski okrug',
     },
   '/web-shop-nema-prodaju': {
-    title: 'Web Shop Nema Prodaju? 5 Razloga i Rešenja | Platinum Zenith',
+    title: 'Web Shop Nema Prodaju? 5 Razloga i Rešenja | AI Vesti',
     description: 'Vaš web shop ima posete, ali nema prodaju? Otkrivamo 5 najčešćih razloga, konkretna rešenja za svaki problem i korake za brže podizanje konverzije.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Web shop nema prodaju - dijagnostika i koraci za rast konverzije',
   },
   '/koliko-kosta-facebook-reklama': {
-    title: 'Koliko Košta Facebook Reklama u Srbiji 2026 | Vodič Kroz Cene | Platinum Zenith',
+    title: 'Koliko Košta Facebook Reklama u Srbiji 2026 | Vodič Kroz Cene | AI Vesti',
     description: 'Koliko košta Facebook reklama u Srbiji 2026: realni CPC/CPM/CPA rasponi, početni budžeti, cena vođenja kampanja i greške koje najskuplje podižu trošak.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Koliko košta Facebook reklama u Srbiji - vodič kroz troškove',
   },
   '/google-reklame-cena': {
-    title: 'Google Reklame Cena 2026 + Vođenje Kampanja | Platinum Zenith',
+    title: 'Google Reklame Cena 2026 + Vođenje Kampanja | AI Vesti',
     description: 'Google reklame cena u Srbiji 2026: realni CPC i CPA po niši, budžeti po fazi rasta i cena vođenja Google Ads kampanja sa fokusom na profit, ne samo klikove.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
-    ogImageAlt: 'Google reklame cena u Srbiji 2026 - vodič Platinum Zenith',
+    ogImageAlt: 'Google reklame cena u Srbiji 2026 - vodič AI Vesti',
   },
   '/instagram-reklame-cena': {
-    title: 'Instagram Reklame Cena 2026 + Vođenje Kampanja | Platinum Zenith',
+    title: 'Instagram Reklame Cena 2026 + Vođenje Kampanja | AI Vesti',
     description: 'Instagram reklame cena u Srbiji 2026: CPC, CPM i CPA benchmark, Reels troškovi, preporučeni start budžet i cena vođenja kampanja pre skaliranja.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
-    ogImageAlt: 'Instagram reklame cena u Srbiji 2026 - vodič Platinum Zenith',
+    ogImageAlt: 'Instagram reklame cena u Srbiji 2026 - vodič AI Vesti',
   },
   '/izrada-wordpress-sajta-cena': {
-    title: 'Izrada WordPress Sajta Cena u Srbiji 2026 | Platinum Zenith',
+    title: 'Izrada WordPress Sajta Cena u Srbiji 2026 | AI Vesti',
     description: 'Izrada WordPress sajta cena u Srbiji 2026: raspon za prezentacione i WooCommerce projekte, rokovi i održavanje, uz jasnu cenu bez skrivenih troškova.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
-    ogImageAlt: 'Izrada WordPress sajta cena u Srbiji 2026 - vodič Platinum Zenith',
+    ogImageAlt: 'Izrada WordPress sajta cena u Srbiji 2026 - vodič AI Vesti',
   },
   '/draft/netokracija-cro-case': {
-    title: 'DRAFT: Kako smo povećali profit 4x kroz CRO izmene | Platinum Zenith',
+    title: 'DRAFT: Kako smo povećali profit 4x kroz CRO izmene | AI Vesti',
     description: 'Interni draft case study članka za Netokraciju o CRO optimizaciji: brzina sajta, mini-korpa, order bumps i Niwa AI logika u realnom e-commerce toku.',
   },
   '/marketing-za-nekretnine': {
-    title: 'Marketing za Agencije za Nekretnine | Platinum Zenith',
+    title: 'Marketing za Agencije za Nekretnine | AI Vesti',
     description: 'Digitalni marketing za agencije za nekretnine u Srbiji. Povećajte broj kupaca i prodavaca kroz Google Ads, SEO i Meta kampanje za nekretnine.',
   },
   '/marketing-za-autoservise': {
-    title: 'Marketing za Autoservise u Srbiji | Platinum Zenith',
+    title: 'Marketing za Autoservise u Srbiji | AI Vesti',
     description: 'Marketing za autoservise u Srbiji: lokalni SEO, Google Ads, sajt i kampanje koje donose pozive i pune raspored servisa.',
   },
   '/marketing-za-frizerske-salone': {
-    title: 'Marketing za Frizerske Salone u Srbiji | Platinum Zenith',
+    title: 'Marketing za Frizerske Salone u Srbiji | AI Vesti',
     description: 'Marketing za frizerske salone u Srbiji: lokalni SEO, Instagram, Google Ads i booking funnel koji donose vise rezervacija i manje praznih termina.',
   },
   '/marketing-za-kozmeticke-salone': {
-    title: 'Marketing za Kozmeticke Salone u Srbiji | Platinum Zenith',
+    title: 'Marketing za Kozmeticke Salone u Srbiji | AI Vesti',
     description: 'Marketing za kozmeticke salone u Srbiji: lokalni SEO, Instagram, Google Ads i booking funnel koji donose vise zakazivanja i manje praznih termina.',
   },
   '/marketing-za-teretane': {
-    title: 'Marketing za Teretane i Fitnes Studije u Srbiji | Platinum Zenith',
+    title: 'Marketing za Teretane i Fitnes Studije u Srbiji | AI Vesti',
     description: 'Marketing za teretane i fitnes studije u Srbiji: lokalni SEO, Google Ads, Instagram kampanje i retencija koji pune salu i zadrzavaju clanove.',
   },
   '/marketing-za-racunovodje': {
-    title: 'Marketing za Računovodstvene Agencije u Srbiji | Platinum Zenith',
+    title: 'Marketing za Računovodstvene Agencije u Srbiji | AI Vesti',
     description: 'Specijalizovani marketing za računovođe i knjigovođe u Srbiji. B2B Google Ads, SEO i LinkedIn strategije koje donose stabilne klijente.',
   },
   '/marketing-za-privatne-klinike': {
-    title: 'Marketing za Privatne Klinike u Srbiji | Platinum Zenith',
+    title: 'Marketing za Privatne Klinike u Srbiji | AI Vesti',
     description: 'Marketing za privatne klinike u Srbiji: Google Ads po specijalizaciji, lokalni SEO, sajt za zakazivanje i remarketing koji dovodi pacijente sa pravom namerom.',
   },
   '/marketing-za-hotele-i-smestaj': {
@@ -1450,42 +1450,42 @@ const ogMeta = {
     serviceType: 'Hospitality and tourism marketing',
     url: `${SITE_URL}/marketing-za-hotele-i-smestaj`,
     areaServed: { '@type': 'Country', name: 'Srbija' },
-    provider: { '@type': 'Organization', name: 'Platinum Zenith', url: SITE_URL },
-    title: 'Marketing za Hotele, Apartmane i Smestaj u Srbiji | Platinum Zenith',
+    provider: { '@type': 'Organization', name: 'AI Vesti', url: SITE_URL },
+    title: 'Marketing za Hotele, Apartmane i Smestaj u Srbiji | AI Vesti',
     description: 'Marketing za hotele i smestaj u Srbiji: SEO, Google Ads i sadrzaj koji puni sobe i smanjuje zavisnost od Booking-a.',
   },
   '/marketing-za-privatne-vrtice': {
-    title: 'Marketing za Privatne Vrtice u Srbiji | Platinum Zenith',
+    title: 'Marketing za Privatne Vrtice u Srbiji | AI Vesti',
     description: 'Marketing za privatne vrtice u Srbiji: lokalni SEO, Google Ads, Instagram kampanje i sajt koji popunjavaju grupe kvalitetnim upisima tokom cele godine.',
   },
   '/marketing-za-advokate': {
-    title: 'Marketing za Advokate u Srbiji | Platinum Zenith',
+    title: 'Marketing za Advokate u Srbiji | AI Vesti',
     description: 'Marketing za advokatske kancelarije u Srbiji: SEO, Google Ads, sajt i content strategija koja donosi kvalifikovane upite i stabilan rast klijenata.',
   },
   '/marketing-za-stomatologe': {
-    title: 'Marketing za Stomatologe u Srbiji | Platinum Zenith',
+    title: 'Marketing za Stomatologe u Srbiji | AI Vesti',
     description: 'Specijalizovani marketing za stomatološke ordinacije: Google Ads, lokalni SEO, sajt i kampanje koje pune kalendar novim pacijentima i povećavaju prihod.',
   },
   '/marketing-za-restorane': {
-    title: 'Marketing za Restorane | Digitalni Marketing za Ugostiteljstvo | Platinum Zenith',
+    title: 'Marketing za Restorane | Digitalni Marketing za Ugostiteljstvo | AI Vesti',
     description: 'Marketing za restorane u Srbiji: Google Business, društvene mreže, oglasi i sajt koji povećavaju rezervacije, porudžbine i popunjenost stolova.',
   },
   '/in-house-tim-vs-agencija': {
-    title: 'In-House Tim ili Marketing Agencija? Uporedni Vodič 2026 | Platinum Zenith',
+    title: 'In-House Tim ili Marketing Agencija? Uporedni Vodič 2026 | AI Vesti',
     description: 'In-house tim ili agencija? Uporedni vodič sa realnim troškovima u Srbiji, prednostima i manama oba modela i jasnim kriterijumima za pravi izbor.',
   },
   '/fiksna-naknada-vs-revenue-share': {
-    title: 'Fiksna Naknada vs Revenue Share | Koji Model Naplate je Bolji? | Platinum Zenith',
+    title: 'Fiksna Naknada vs Revenue Share | Koji Model Naplate je Bolji? | AI Vesti',
     description: 'Fiksna naknada ili revenue share? Praktično poređenje modela naplate agencije sa primerima iz prakse, rizicima i savetima za profitabilniji izbor.',
   },
   '/facebook-oglasi-ne-rade': {
-    title: 'Facebook Oglasi Ne Rade? 6 Razloga i Kako Popraviti | Platinum Zenith',
+    title: 'Facebook Oglasi Ne Rade? 6 Razloga i Kako Popraviti | AI Vesti',
     description: 'Zašto vaši Facebook oglasi ne donose rezultate i šta konkretno da promenite. Dijagnostika najčešćih grešaka sa koracima za popravku.',
     ogImage: `${SITE_URL}/pz-og.jpg`,
     ogImageAlt: 'Facebook oglasi ne rade - 6 razloga i plan popravke kampanje',
   },
   '/alati/roi-kalkulator': {
-    title: 'ROI Kalkulator za Marketing | Besplatan Alat | Platinum Zenith',
+    title: 'ROI Kalkulator za Marketing | Besplatan Alat | AI Vesti',
     description: 'Besplatan ROI kalkulator za marketing: unesite budžet, prihod i maržu, pa odmah izračunajte realan povrat investicije i profit kampanja.',
   },
 }
@@ -2131,7 +2131,7 @@ function injectServerArticleSchema(html, cleanPath, canonicalUrl) {
     },
     publisher: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
+      name: 'AI Vesti',
       url: SITE_URL,
       logo: {
         '@type': 'ImageObject',
@@ -2172,7 +2172,7 @@ function injectServerBlogListingSchema(html, cleanPath) {
   const blogSchema = {
     '@context': 'https://schema.org',
     '@type': 'Blog',
-    name: 'Platinum Zenith Blog',
+    name: 'AI Vesti Blog',
     url: `${SITE_URL}/blog`,
     inLanguage: 'sr-RS',
     blogPost: posts.map((post) => {
@@ -2189,7 +2189,7 @@ function injectServerBlogListingSchema(html, cleanPath) {
         },
         publisher: {
           '@type': 'Organization',
-          name: 'Platinum Zenith',
+          name: 'AI Vesti',
           url: SITE_URL,
           logo: {
             '@type': 'ImageObject',
@@ -2320,13 +2320,13 @@ function truncateOgTitle(value, maxLength = 95) {
 
 function buildDynamicBlogOgTitle(baseTitle, isDraft) {
   const cleanTitle = String(baseTitle || '').trim()
-  if (!cleanTitle) return isDraft ? 'DRAFT | Platinum Zenith' : 'Platinum Zenith Blog'
+  if (!cleanTitle) return isDraft ? 'DRAFT | AI Vesti' : 'AI Vesti Blog'
 
   if (isDraft) {
-    return truncateOgTitle(`DRAFT: ${cleanTitle} | Platinum Zenith`)
+    return truncateOgTitle(`DRAFT: ${cleanTitle} | AI Vesti`)
   }
 
-  return truncateOgTitle(`${cleanTitle} | Platinum Zenith Blog`)
+  return truncateOgTitle(`${cleanTitle} | AI Vesti Blog`)
 }
 
 function escapeHtmlText(value) {

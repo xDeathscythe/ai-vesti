@@ -77,7 +77,7 @@ export default function BlogPage() {
   )
 
   const blogCollectionSchema = useMemo(() => {
-    const siteUrl = 'https://platinumzenith.com'
+    const siteUrl = 'https://aivesti.rs'
 
     return {
       '@context': 'https://schema.org',
@@ -85,7 +85,7 @@ export default function BlogPage() {
         {
           '@type': 'CollectionPage',
           '@id': `${siteUrl}/blog#webpage`,
-          name: 'Platinum Zenith Blog',
+          name: 'AI Vesti Blog',
           description: 'Praktični saveti o marketingu, prodaji i rastu biznisa.',
           url: `${siteUrl}/blog`,
           inLanguage: 'sr-RS',
@@ -96,13 +96,13 @@ export default function BlogPage() {
         {
           '@type': 'Blog',
           '@id': `${siteUrl}/blog#blog`,
-          name: 'Platinum Zenith Blog',
+          name: 'AI Vesti Blog',
           description: 'Praktični saveti o marketingu, prodaji i rastu biznisa.',
           url: `${siteUrl}/blog`,
           inLanguage: 'sr-RS',
           publisher: {
             '@type': 'Organization',
-            name: 'Platinum Zenith',
+            name: 'AI Vesti',
             url: siteUrl,
           },
           about: MONEY_RESOURCE_LINKS.map((resource) => ({

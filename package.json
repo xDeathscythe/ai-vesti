@@ -1,5 +1,5 @@
 {
-  "name": "platinum-zenith-site",
+  "name": "ai-vesti",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -122,5 +122,6 @@
     "tailwindcss": "^4.1.18",
     "terser": "^5.46.0",
     "vite": "^7.3.1"
-  }
+  },
+  "description": "AI Vesti - Srpski portal za AI novosti, alate i uticaj na biznis"
 }

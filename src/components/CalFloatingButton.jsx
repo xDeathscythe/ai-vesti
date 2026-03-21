@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 
-const CAL_LINK = 'platinumzenith/info'
+const CAL_LINK = 'aivesti/info'
 
 export default function CalFloatingButton() {
   const [open, setOpen] = useState(false)

@@ -198,7 +198,7 @@ function extractFaqEntriesFromContent(content) {
 }
 
 function ShareButtons({ title, slug }) {
-  const url = `https://platinumzenith.com/blog/${slug}`
+  const url = `https://aivesti.rs/blog/${slug}`
   const text = encodeURIComponent(title)
   const encodedUrl = encodeURIComponent(url)
 
@@ -453,26 +453,26 @@ export default function BlogPostPage() {
     author: {
       '@type': 'Person',
       name: 'Aleksandar Nenadović',
-      url: 'https://platinumzenith.com/o-nama',
+      url: 'https://aivesti.rs/o-nama',
     },
     publisher: {
       '@type': 'Organization',
-      name: 'Platinum Zenith',
-      url: 'https://platinumzenith.com',
+      name: 'AI Vesti',
+      url: 'https://aivesti.rs',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://platinumzenith.com/pz-logo.svg',
+        url: 'https://aivesti.rs/pz-logo.svg',
       },
     },
-    url: `https://platinumzenith.com/blog/${post.slug}`,
+    url: `https://aivesti.rs/blog/${post.slug}`,
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `https://platinumzenith.com/blog/${post.slug}`,
+      '@id': `https://aivesti.rs/blog/${post.slug}`,
     },
     articleSection: post.category,
     wordCount: post.content ? post.content.split(/\s+/).length : undefined,
     inLanguage: 'sr-RS',
-    image: post.image ? `https://platinumzenith.com${post.image}` : 'https://platinumzenith.com/og-image.jpg',
+    image: post.image ? `https://aivesti.rs${post.image}` : 'https://aivesti.rs/og-image.jpg',
   }
 
   const faqEntries = extractFaqEntriesFromContent(post.content)

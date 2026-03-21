@@ -22,7 +22,7 @@ const __dirname = __serverDir
 const PORT = process.env.PORT || 3000
 const app = express()
 
-const CANONICAL_HOST = 'platinumzenith.com'
+const CANONICAL_HOST = 'aivesti.rs'
 const LOCAL_HOSTS = new Set(['localhost', '127.0.0.1'])
 
 app.set('trust proxy', true)
@@ -293,7 +293,7 @@ process.on('uncaughtException', (err) => {
 })
 
 app.listen(PORT, () => {
-  console.log(`🚀 Platinum Zenith server running on port ${PORT}`)
+  console.log(`🚀 AI Vesti server running on port ${PORT}`)
   console.log(`   Frontend: http://localhost:${PORT}`)
   console.log(`   Admin:    http://localhost:${PORT}/log`)
   console.log(`   API:      http://localhost:${PORT}/api`)

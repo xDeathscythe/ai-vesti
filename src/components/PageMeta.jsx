@@ -7,8 +7,8 @@ import { useLocation } from 'react-router-dom'
  */
 export default function PageMeta({ title, description, ogImage }) {
   const location = useLocation()
-  const siteName = 'Platinum Zenith'
-  const baseUrl = 'https://platinumzenith.com'
+  const siteName = 'AI Vesti'
+  const baseUrl = 'https://aivesti.rs'
   const fullTitle = title ? `${title} | ${siteName}` : `${siteName} | Digitalna Agencija`
   const ogImg = ogImage || `${baseUrl}/og-image.jpg`
   const url = `${baseUrl}${location.pathname}`

@@ -79,7 +79,7 @@ export default function usePageMeta() {
 
       const ogImage = document.querySelector('meta[property="og:image"]')
       if (ogImage) ogImage.setAttribute('content', ogImageUrl)
-      const ogImageAltContent = meta.ogImageAlt || 'Platinum Zenith - Digitalna agencija iz Zrenjanina'
+      const ogImageAltContent = meta.ogImageAlt || 'AI Vesti - Digitalna agencija iz Zrenjanina'
       const ogImageAlt = document.querySelector('meta[property="og:image:alt"]')
       if (ogImageAlt) ogImageAlt.setAttribute('content', ogImageAltContent)
       const twImage = document.querySelector('meta[name="twitter:image"]')
@@ -119,13 +119,13 @@ export default function usePageMeta() {
 
           const post = blogPosts.find(p => p.slug === blogMatch[1])
           if (post) {
-            document.title = `${post.title} | Platinum Zenith Blog`
+            document.title = `${post.title} | AI Vesti Blog`
             const postDescription = post.excerpt || meta.description
             const postImage = post.ogImage
               || (post.image
                 ? (post.image.startsWith('http') ? post.image : `${SITE_URL}${post.image}`)
                 : `${SITE_URL}/og-image.jpg`)
-            const postImageAlt = post.ogImageAlt || `${post.title} | Platinum Zenith`
+            const postImageAlt = post.ogImageAlt || `${post.title} | AI Vesti`
 
             if (descTag) descTag.setAttribute('content', postDescription)
             if (ogTitle) ogTitle.setAttribute('content', post.title)
