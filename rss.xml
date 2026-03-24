@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Platinum Zenith Blog</title>
+    <link>https://platinumzenith.com/blog</link>
+    <description>Praktični saveti o marketingu, prodaji i rastu biznisa.</description>
+    <language>sr-rs</language>
+    <lastBuildDate>Sat, 21 Mar 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://platinumzenith.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenAI GPT-5: sta znamo i sta ocekivati u 2026. godini</title>
+      <link>https://platinumzenith.com/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026</link>
+      <guid isPermaLink="true">https://platinumzenith.com/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026</guid>
+      <pubDate>Sat, 21 Mar 2026 00:00:00 GMT</pubDate>
+      <category>AI Novosti</category>
+      <description>Pregled svega sto je poznato o GPT-5 modelu. Mogucnosti, datum izlaska, uticaj na biznis i kako se pripremiti za sledecu generaciju AI-ja.</description>
+    </item>
+    <item>
+      <title>Google AI Overviews: kako AI odgovori menjaju SEO strategiju u 2026</title>
+      <link>https://platinumzenith.com/blog/google-ai-overviews-uticaj-na-seo-srbija-2026</link>
+      <guid isPermaLink="true">https://platinumzenith.com/blog/google-ai-overviews-uticaj-na-seo-srbija-2026</guid>
+      <pubDate>Sat, 21 Mar 2026 00:00:00 GMT</pubDate>
+      <category>Google &amp; SEO</category>
+      <description>Google AI Overviews smanjuju organski saobracaj za 60% nekih upita. Kako se prilagoditi i sta znaci za sajtove u Srbiji.</description>
+    </item>
+    <item>
+      <title>Meta AI Studio: besplatno kreiranje AI agenata za vas biznis</title>
+      <link>https://platinumzenith.com/blog/meta-ai-studio-kreiranje-ai-agenata-za-biznis-2026</link>
+      <guid isPermaLink="true">https://platinumzenith.com/blog/meta-ai-studio-kreiranje-ai-agenata-za-biznis-2026</guid>
+      <pubDate>Sat, 21 Mar 2026 00:00:00 GMT</pubDate>
+      <category>AI Alati</category>
+      <description>Meta je lansirala AI Studio za kreiranje custom AI agenata. Kako ih srpske firme mogu koristiti za customer support i prodaju.</description>
+    </item>
+    <item>
+      <title>Claude 4 (Anthropic): sta donosi novog za programere i marketare</title>
+      <link>https://platinumzenith.com/blog/claude-4-anthropic-sta-donosi-novog-za-programere-i-marketare-2026</link>
+      <guid isPermaLink="true">https://platinumzenith.com/blog/claude-4-anthropic-sta-donosi-novog-za-programere-i-marketare-2026</guid>
+      <pubDate>Sat, 21 Mar 2026 00:00:00 GMT</pubDate>
+      <category>AI Novosti</category>
+      <description>Anthropic je lansirao Claude 4 sa poboljsanim kodiranjem, analizom i kreativnim pisanjem. Pregled mogucnosti i poredjenje sa GPT-4o.</description>
+    </item>
+  </channel>
+</rss>
