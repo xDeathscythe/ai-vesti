@@ -1,5 +1,12 @@
 {
-  "generatedAt": "2026-03-21T14:28:18.051Z",
-  "issueCount": 0,
-  "issues": []
+  "generatedAt": "2026-03-24T09:24:11.492Z",
+  "issueCount": 6,
+  "issues": [
+    "client SearchAction target: expected \"https://platinumzenith.com/blog?search={search_term_string}\", got \"https://aivesti.rs/blog?search={search_term_string}\"",
+    "server SearchAction target: expected \"https://platinumzenith.com/blog?search={search_term_string}\", got \"https://aivesti.rs/blog?search={search_term_string}\"",
+    "search alias canonical: expected \"https://platinumzenith.com/blog\", got \"https://aivesti.rs/blog\"",
+    "search alias og:url: expected \"https://platinumzenith.com/blog\", got \"https://aivesti.rs/blog\"",
+    "root search alias canonical: expected \"https://platinumzenith.com/\", got \"https://aivesti.rs/\"",
+    "root search alias og:url: expected \"https://platinumzenith.com/\", got \"https://aivesti.rs/\""
+  ]
 }

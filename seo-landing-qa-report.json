@@ -1,260 +1,352 @@
 {
-  "generatedAt": "2026-03-21T14:28:19.382Z",
+  "generatedAt": "2026-03-24T09:24:12.341Z",
   "targets": 23,
-  "failing": 0,
+  "failing": 23,
   "checks": [
     {
       "route": "/google-reklame-cena",
       "component": "GoogleReklameCenaPage",
       "file": "src\\pages\\GoogleReklameCenaPage.jsx",
-      "uniqueInternalLinks": 12,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/instagram-reklame-cena",
       "component": "InstagramReklameCenaPage",
       "file": "src\\pages\\InstagramReklameCenaPage.jsx",
-      "uniqueInternalLinks": 10,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/izrada-wordpress-sajta-cena",
       "component": "IzradaWordpressSajtaCenaPage",
       "file": "src\\pages\\IzradaWordpressSajtaCenaPage.jsx",
-      "uniqueInternalLinks": 11,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/koliko-kosta-facebook-reklama",
       "component": "KolikoKostaFacebookReklamaPage",
       "file": "src\\pages\\KolikoKostaFacebookReklamaPage.jsx",
-      "uniqueInternalLinks": 6,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/seo-optimizacija-cena",
       "component": "SeoOptimizacijaCenaPage",
       "file": "src\\pages\\SeoOptimizacijaCenaPage.jsx",
-      "uniqueInternalLinks": 6,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/cene-izrade-sajta",
       "component": "CeneIzradeSajtaPage",
       "file": "src\\pages\\CeneIzradeSajtaPage.jsx",
-      "uniqueInternalLinks": 7,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/cene-digitalnog-marketinga",
       "component": "CeneDigitalnogMarketingaPage",
       "file": "src\\pages\\CeneDigitalnogMarketingaPage.jsx",
-      "uniqueInternalLinks": 7,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/marketing-agencija-beograd",
       "component": "MarketingAgencijaBgPage",
       "file": "src\\pages\\MarketingAgencijaBgPage.jsx",
-      "uniqueInternalLinks": 23,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/marketing-agencija-zrenjanin",
       "component": "MarketingAgencijaZrenjaninPage",
       "file": "src\\pages\\MarketingAgencijaZrenjaninPage.jsx",
-      "uniqueInternalLinks": 8,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/marketing-agencija-novi-sad",
       "component": "MarketingAgencijaNsPage",
       "file": "src\\pages\\MarketingAgencijaNsPage.jsx",
-      "uniqueInternalLinks": 23,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/in-house-tim-vs-agencija",
       "component": "InHouseVsAgencijaPage",
       "file": "src\\pages\\InHouseVsAgencijaPage.jsx",
-      "uniqueInternalLinks": 8,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/fiksna-naknada-vs-revenue-share",
       "component": "FiksnaNaknadaVsRevenueSharePage",
       "file": "src\\pages\\FiksnaNaknadaVsRevenueSharePage.jsx",
-      "uniqueInternalLinks": 8,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/facebook-oglasi-ne-rade",
       "component": "FacebookOglasiNeRadePage",
       "file": "src\\pages\\FacebookOglasiNeRadePage.jsx",
-      "uniqueInternalLinks": 8,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/web-shop-nema-prodaju",
       "component": "WebShopNemaProdajuPage",
       "file": "src\\pages\\WebShopNemaProdajuPage.jsx",
-      "uniqueInternalLinks": 6,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/marketing-za-advokate",
       "component": "MarketingZaAdvokatePage",
       "file": "src\\pages\\MarketingZaAdvokatePage.jsx",
-      "uniqueInternalLinks": 13,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/marketing-za-stomatologe",
       "component": "MarketingZaStomatologePage",
       "file": "src\\pages\\MarketingZaStomatologePage.jsx",
-      "uniqueInternalLinks": 16,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/marketing-za-restorane",
       "component": "MarketingZaRestoranePage",
       "file": "src\\pages\\MarketingZaRestoranePage.jsx",
-      "uniqueInternalLinks": 14,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/marketing-za-nekretnine",
       "component": "MarketingZaNekretninePage",
       "file": "src\\pages\\MarketingZaNekretninePage.jsx",
-      "uniqueInternalLinks": 7,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/marketing-za-frizerske-salone",
       "component": "MarketingZaFrizerskeSalonePage",
       "file": "src\\pages\\MarketingZaFrizerskeSalonePage.jsx",
-      "uniqueInternalLinks": 12,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/marketing-za-autoservise",
       "component": "MarketingZaAutoservisePage",
       "file": "src\\pages\\MarketingZaAutoservisePage.jsx",
-      "uniqueInternalLinks": 11,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/marketing-za-kozmeticke-salone",
       "component": "MarketingZaKozmetickeSalonePage",
       "file": "src\\pages\\MarketingZaKozmetickeSalonePage.jsx",
-      "uniqueInternalLinks": 12,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/marketing-za-teretane",
       "component": "MarketingZaTeretanePage",
       "file": "src\\pages\\MarketingZaTeretanePage.jsx",
-      "uniqueInternalLinks": 11,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     },
     {
       "route": "/marketing-za-racunovodje",
       "component": "MarketingZaRacunovodjePage",
       "file": "src\\pages\\MarketingZaRacunovodjePage.jsx",
-      "uniqueInternalLinks": 16,
-      "hasKontakt": true,
+      "uniqueInternalLinks": 0,
+      "hasKontakt": false,
       "hasRouteSchema": true,
       "hasFaqSchema": true,
       "hasBreadcrumbSchema": true,
-      "issues": []
+      "issues": [
+        "component-file-missing",
+        "canonical-not-injected",
+        "og-url-not-injected"
+      ]
     }
   ]
 }

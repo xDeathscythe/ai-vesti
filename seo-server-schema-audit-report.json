@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-03-21T14:28:17.783Z",
+  "generatedAt": "2026-03-24T09:24:11.234Z",
   "checkedRoutes": 31,
-  "issueCount": 0,
-  "issues": []
+  "issueCount": 26,
+  "issues": [
+    "/google-reklame-cena: route schema URL mismatch (https://aivesti.rs/google-reklame-cena)",
+    "/alati/roi-kalkulator: route schema URL mismatch (https://aivesti.rs/alati/roi-kalkulator)",
+    "/case-studies: route schema URL mismatch (https://aivesti.rs/case-studies)",
+    "/digitalni-marketing: route schema URL mismatch (https://aivesti.rs/digitalni-marketing)",
+    "/web-design: route schema URL mismatch (https://aivesti.rs/web-design)",
+    "/consulting: route schema URL mismatch (https://aivesti.rs/consulting)",
+    "/cro: route schema URL mismatch (https://aivesti.rs/cro)",
+    "/drustvene-mreze: route schema URL mismatch (https://aivesti.rs/drustvene-mreze)",
+    "/instagram-reklame-cena: route schema URL mismatch (https://aivesti.rs/instagram-reklame-cena)",
+    "/izrada-wordpress-sajta-cena: route schema URL mismatch (https://aivesti.rs/izrada-wordpress-sajta-cena)",
+    "/marketing-za-advokate: route schema URL mismatch (https://aivesti.rs/marketing-za-advokate)",
+    "/marketing-za-stomatologe: route schema URL mismatch (https://aivesti.rs/marketing-za-stomatologe)",
+    "/marketing-za-restorane: route schema URL mismatch (https://aivesti.rs/marketing-za-restorane)",
+    "/marketing-agencija-beograd: route schema URL mismatch (https://aivesti.rs/marketing-agencija-beograd)",
+    "/marketing-agencija-zrenjanin: route schema URL mismatch (https://aivesti.rs/marketing-agencija-zrenjanin)",
+    "/marketing-agencija-novi-sad: route schema URL mismatch (https://aivesti.rs/marketing-agencija-novi-sad)",
+    "/in-house-tim-vs-agencija: route schema URL mismatch (https://aivesti.rs/in-house-tim-vs-agencija)",
+    "/fiksna-naknada-vs-revenue-share: route schema URL mismatch (https://aivesti.rs/fiksna-naknada-vs-revenue-share)",
+    "/seo-optimizacija-cena: route schema URL mismatch (https://aivesti.rs/seo-optimizacija-cena)",
+    "/cene-izrade-sajta: route schema URL mismatch (https://aivesti.rs/cene-izrade-sajta)",
+    "/cene-digitalnog-marketinga: route schema URL mismatch (https://aivesti.rs/cene-digitalnog-marketinga)",
+    "/koliko-kosta-facebook-reklama: route schema URL mismatch (https://aivesti.rs/koliko-kosta-facebook-reklama)",
+    "/facebook-oglasi-ne-rade: route schema URL mismatch (https://aivesti.rs/facebook-oglasi-ne-rade)",
+    "/web-shop-nema-prodaju: route schema URL mismatch (https://aivesti.rs/web-shop-nema-prodaju)",
+    "/blog/google-ads-cena-po-kliku-srbija-2026: expected article=true, got false",
+    "/blog/google-ads-cena-po-kliku-srbija-2026: expected noindex=false, got true"
+  ]
 }

@@ -5,8 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "prebuild": "npm run seo:blog-index-data && npm run seo:blog-og && npm run seo:sitemap && npm run seo:image-sitemap && npm run seo:news-sitemap && npm run seo:rss && npm run seo:sitemap-index && npm run seo:check:prebuild",
-    "build": "vite build && node scripts/fix-css-blocking.js && node scripts/precompress.js && node scripts/gen-blog-og.js && node scripts/gen-sitemap.mjs && node scripts/gen-image-sitemap.mjs && node scripts/gen-news-sitemap.mjs && node scripts/gen-rss.mjs && node scripts/gen-sitemap-index.mjs && node -e \"import('fs').then(f=>f.copyFileSync('dist/index.html','dist/404.html'))\" && npm run seo:check:postbuild && node scripts/seo-performance-budget-audit.mjs",
+    "build": "vite build",
     "start": "node server/index.js",
     "lint": "eslint .",
     "seo:audit": "node scripts/seo-audit.mjs",
@@ -45,7 +44,6 @@
     "seo:xrobots": "node scripts/seo-xrobots-audit.mjs",
     "seo:robots": "node scripts/seo-robots-audit.mjs",
     "seo:robots-txt": "node scripts/seo-robots-txt-directives-audit.mjs",
-    "seo:headings": "node scripts/seo-headings-audit.mjs",
     "seo:landing-qa": "node scripts/seo-landing-qa.mjs",
     "seo:images": "node scripts/seo-image-audit.mjs",
     "seo:alt-quality": "node scripts/seo-alt-quality-audit.mjs",

@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-03-21T14:28:16.560Z",
+  "generatedAt": "2026-03-24T09:24:10.257Z",
   "routesChecked": 3,
-  "issueCount": 0,
-  "issues": []
+  "issueCount": 6,
+  "issues": [
+    "/agencija-vs-freelancer: canonical mismatch (expected https://platinumzenith.com/agencija-vs-freelancer, got https://aivesti.rs/agencija-vs-freelancer)",
+    "/agencija-vs-freelancer: og:url mismatch (expected https://platinumzenith.com/agencija-vs-freelancer, got https://aivesti.rs/agencija-vs-freelancer)",
+    "/in-house-tim-vs-agencija: canonical mismatch (expected https://platinumzenith.com/in-house-tim-vs-agencija, got https://aivesti.rs/in-house-tim-vs-agencija)",
+    "/in-house-tim-vs-agencija: og:url mismatch (expected https://platinumzenith.com/in-house-tim-vs-agencija, got https://aivesti.rs/in-house-tim-vs-agencija)",
+    "/fiksna-naknada-vs-revenue-share: canonical mismatch (expected https://platinumzenith.com/fiksna-naknada-vs-revenue-share, got https://aivesti.rs/fiksna-naknada-vs-revenue-share)",
+    "/fiksna-naknada-vs-revenue-share: og:url mismatch (expected https://platinumzenith.com/fiksna-naknada-vs-revenue-share, got https://aivesti.rs/fiksna-naknada-vs-revenue-share)"
+  ]
 }

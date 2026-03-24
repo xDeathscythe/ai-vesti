@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-03-21T14:28:16.059Z",
-  "filesChecked": 6,
+  "generatedAt": "2026-03-24T09:24:09.837Z",
+  "filesChecked": 4,
   "issueCount": 0,
   "checks": [
     {
@@ -33,22 +33,6 @@
       "eagerCount": 2,
       "highCount": 0,
       "maxEager": 2,
-      "allowHighPriority": false
-    },
-    {
-      "file": "src/pages/CaseStudiesPage.jsx",
-      "images": 1,
-      "eagerCount": 0,
-      "highCount": 0,
-      "maxEager": 0,
-      "allowHighPriority": false
-    },
-    {
-      "file": "src/pages/WebDesignPage.jsx",
-      "images": 1,
-      "eagerCount": 0,
-      "highCount": 0,
-      "maxEager": 0,
       "allowHighPriority": false
     }
   ],

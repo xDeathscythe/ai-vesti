@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-03-21T14:28:17.878Z",
+  "generatedAt": "2026-03-24T09:24:11.327Z",
   "routesChecked": 3,
-  "issueCount": 0,
-  "issues": []
+  "issueCount": 15,
+  "issues": [
+    "/google-reklame-cena: HowTo url mismatch (expected https://platinumzenith.com/google-reklame-cena, got https://aivesti.rs/google-reklame-cena)",
+    "/google-reklame-cena: step #1 invalid URL (https://aivesti.rs/google-reklame-cena#vrednost-klijenta)",
+    "/google-reklame-cena: step #2 invalid URL (https://aivesti.rs/google-reklame-cena#maksimalni-cpa)",
+    "/google-reklame-cena: step #3 invalid URL (https://aivesti.rs/google-reklame-cena#broj-leadova)",
+    "/google-reklame-cena: step #4 invalid URL (https://aivesti.rs/google-reklame-cena#test-budzet-google)",
+    "/instagram-reklame-cena: HowTo url mismatch (expected https://platinumzenith.com/instagram-reklame-cena, got https://aivesti.rs/instagram-reklame-cena)",
+    "/instagram-reklame-cena: step #1 invalid URL (https://aivesti.rs/instagram-reklame-cena#cilj-kampanje)",
+    "/instagram-reklame-cena: step #2 invalid URL (https://aivesti.rs/instagram-reklame-cena#test-budzet)",
+    "/instagram-reklame-cena: step #3 invalid URL (https://aivesti.rs/instagram-reklame-cena#cold-retargeting)",
+    "/instagram-reklame-cena: step #4 invalid URL (https://aivesti.rs/instagram-reklame-cena#skaliranje)",
+    "/izrada-wordpress-sajta-cena: HowTo url mismatch (expected https://platinumzenith.com/izrada-wordpress-sajta-cena, got https://aivesti.rs/izrada-wordpress-sajta-cena)",
+    "/izrada-wordpress-sajta-cena: step #1 invalid URL (https://aivesti.rs/izrada-wordpress-sajta-cena#tip-sajta)",
+    "/izrada-wordpress-sajta-cena: step #2 invalid URL (https://aivesti.rs/izrada-wordpress-sajta-cena#scope-funkcionalnosti)",
+    "/izrada-wordpress-sajta-cena: step #3 invalid URL (https://aivesti.rs/izrada-wordpress-sajta-cena#tco-plan)",
+    "/izrada-wordpress-sajta-cena: step #4 invalid URL (https://aivesti.rs/izrada-wordpress-sajta-cena#post-launch-plan)"
+  ]
 }

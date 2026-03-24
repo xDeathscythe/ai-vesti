@@ -1,9 +1,4126 @@
 {
-  "generatedAt": "2026-03-21T14:28:15.655Z",
+  "generatedAt": "2026-03-24T09:24:09.495Z",
   "routeCount": 69,
   "trailingSlashAliasChecks": 68,
   "queryHashAliasChecks": 206,
   "totalChecks": 343,
-  "issueCount": 0,
-  "issues": []
+  "issueCount": 686,
+  "issues": [
+    {
+      "route": "/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/",
+      "actual": "https://aivesti.rs/"
+    },
+    {
+      "route": "/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/",
+      "actual": "https://aivesti.rs/"
+    },
+    {
+      "route": "/?utm_source=seo-audit",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/",
+      "actual": "https://aivesti.rs/"
+    },
+    {
+      "route": "/?utm_source=seo-audit",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/",
+      "actual": "https://aivesti.rs/"
+    },
+    {
+      "route": "/#hero",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/",
+      "actual": "https://aivesti.rs/"
+    },
+    {
+      "route": "/#hero",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/",
+      "actual": "https://aivesti.rs/"
+    },
+    {
+      "route": "/web-design",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/web-design",
+      "actual": "https://aivesti.rs/web-design"
+    },
+    {
+      "route": "/web-design",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/web-design",
+      "actual": "https://aivesti.rs/web-design"
+    },
+    {
+      "route": "/web-design/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/web-design",
+      "actual": "https://aivesti.rs/web-design"
+    },
+    {
+      "route": "/web-design/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/web-design",
+      "actual": "https://aivesti.rs/web-design"
+    },
+    {
+      "route": "/web-design?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/web-design",
+      "actual": "https://aivesti.rs/web-design"
+    },
+    {
+      "route": "/web-design?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/web-design",
+      "actual": "https://aivesti.rs/web-design"
+    },
+    {
+      "route": "/web-design#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/web-design",
+      "actual": "https://aivesti.rs/web-design"
+    },
+    {
+      "route": "/web-design#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/web-design",
+      "actual": "https://aivesti.rs/web-design"
+    },
+    {
+      "route": "/web-design?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/web-design",
+      "actual": "https://aivesti.rs/web-design"
+    },
+    {
+      "route": "/web-design?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/web-design",
+      "actual": "https://aivesti.rs/web-design"
+    },
+    {
+      "route": "/digitalni-marketing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/digitalni-marketing",
+      "actual": "https://aivesti.rs/digitalni-marketing"
+    },
+    {
+      "route": "/digitalni-marketing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/digitalni-marketing",
+      "actual": "https://aivesti.rs/digitalni-marketing"
+    },
+    {
+      "route": "/digitalni-marketing/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/digitalni-marketing",
+      "actual": "https://aivesti.rs/digitalni-marketing"
+    },
+    {
+      "route": "/digitalni-marketing/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/digitalni-marketing",
+      "actual": "https://aivesti.rs/digitalni-marketing"
+    },
+    {
+      "route": "/digitalni-marketing?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/digitalni-marketing",
+      "actual": "https://aivesti.rs/digitalni-marketing"
+    },
+    {
+      "route": "/digitalni-marketing?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/digitalni-marketing",
+      "actual": "https://aivesti.rs/digitalni-marketing"
+    },
+    {
+      "route": "/digitalni-marketing#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/digitalni-marketing",
+      "actual": "https://aivesti.rs/digitalni-marketing"
+    },
+    {
+      "route": "/digitalni-marketing#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/digitalni-marketing",
+      "actual": "https://aivesti.rs/digitalni-marketing"
+    },
+    {
+      "route": "/digitalni-marketing?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/digitalni-marketing",
+      "actual": "https://aivesti.rs/digitalni-marketing"
+    },
+    {
+      "route": "/digitalni-marketing?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/digitalni-marketing",
+      "actual": "https://aivesti.rs/digitalni-marketing"
+    },
+    {
+      "route": "/consulting",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/consulting",
+      "actual": "https://aivesti.rs/consulting"
+    },
+    {
+      "route": "/consulting",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/consulting",
+      "actual": "https://aivesti.rs/consulting"
+    },
+    {
+      "route": "/consulting/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/consulting",
+      "actual": "https://aivesti.rs/consulting"
+    },
+    {
+      "route": "/consulting/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/consulting",
+      "actual": "https://aivesti.rs/consulting"
+    },
+    {
+      "route": "/consulting?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/consulting",
+      "actual": "https://aivesti.rs/consulting"
+    },
+    {
+      "route": "/consulting?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/consulting",
+      "actual": "https://aivesti.rs/consulting"
+    },
+    {
+      "route": "/consulting#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/consulting",
+      "actual": "https://aivesti.rs/consulting"
+    },
+    {
+      "route": "/consulting#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/consulting",
+      "actual": "https://aivesti.rs/consulting"
+    },
+    {
+      "route": "/consulting?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/consulting",
+      "actual": "https://aivesti.rs/consulting"
+    },
+    {
+      "route": "/consulting?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/consulting",
+      "actual": "https://aivesti.rs/consulting"
+    },
+    {
+      "route": "/cro",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cro",
+      "actual": "https://aivesti.rs/cro"
+    },
+    {
+      "route": "/cro",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cro",
+      "actual": "https://aivesti.rs/cro"
+    },
+    {
+      "route": "/cro/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cro",
+      "actual": "https://aivesti.rs/cro"
+    },
+    {
+      "route": "/cro/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cro",
+      "actual": "https://aivesti.rs/cro"
+    },
+    {
+      "route": "/cro?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cro",
+      "actual": "https://aivesti.rs/cro"
+    },
+    {
+      "route": "/cro?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cro",
+      "actual": "https://aivesti.rs/cro"
+    },
+    {
+      "route": "/cro#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cro",
+      "actual": "https://aivesti.rs/cro"
+    },
+    {
+      "route": "/cro#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cro",
+      "actual": "https://aivesti.rs/cro"
+    },
+    {
+      "route": "/cro?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cro",
+      "actual": "https://aivesti.rs/cro"
+    },
+    {
+      "route": "/cro?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cro",
+      "actual": "https://aivesti.rs/cro"
+    },
+    {
+      "route": "/drustvene-mreze",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/drustvene-mreze",
+      "actual": "https://aivesti.rs/drustvene-mreze"
+    },
+    {
+      "route": "/drustvene-mreze",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/drustvene-mreze",
+      "actual": "https://aivesti.rs/drustvene-mreze"
+    },
+    {
+      "route": "/drustvene-mreze/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/drustvene-mreze",
+      "actual": "https://aivesti.rs/drustvene-mreze"
+    },
+    {
+      "route": "/drustvene-mreze/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/drustvene-mreze",
+      "actual": "https://aivesti.rs/drustvene-mreze"
+    },
+    {
+      "route": "/drustvene-mreze?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/drustvene-mreze",
+      "actual": "https://aivesti.rs/drustvene-mreze"
+    },
+    {
+      "route": "/drustvene-mreze?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/drustvene-mreze",
+      "actual": "https://aivesti.rs/drustvene-mreze"
+    },
+    {
+      "route": "/drustvene-mreze#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/drustvene-mreze",
+      "actual": "https://aivesti.rs/drustvene-mreze"
+    },
+    {
+      "route": "/drustvene-mreze#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/drustvene-mreze",
+      "actual": "https://aivesti.rs/drustvene-mreze"
+    },
+    {
+      "route": "/drustvene-mreze?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/drustvene-mreze",
+      "actual": "https://aivesti.rs/drustvene-mreze"
+    },
+    {
+      "route": "/drustvene-mreze?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/drustvene-mreze",
+      "actual": "https://aivesti.rs/drustvene-mreze"
+    },
+    {
+      "route": "/faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/faq",
+      "actual": "https://aivesti.rs/faq"
+    },
+    {
+      "route": "/faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/faq",
+      "actual": "https://aivesti.rs/faq"
+    },
+    {
+      "route": "/faq/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/faq",
+      "actual": "https://aivesti.rs/faq"
+    },
+    {
+      "route": "/faq/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/faq",
+      "actual": "https://aivesti.rs/faq"
+    },
+    {
+      "route": "/faq?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/faq",
+      "actual": "https://aivesti.rs/faq"
+    },
+    {
+      "route": "/faq?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/faq",
+      "actual": "https://aivesti.rs/faq"
+    },
+    {
+      "route": "/faq#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/faq",
+      "actual": "https://aivesti.rs/faq"
+    },
+    {
+      "route": "/faq#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/faq",
+      "actual": "https://aivesti.rs/faq"
+    },
+    {
+      "route": "/faq?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/faq",
+      "actual": "https://aivesti.rs/faq"
+    },
+    {
+      "route": "/faq?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/faq",
+      "actual": "https://aivesti.rs/faq"
+    },
+    {
+      "route": "/kontakt",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/kontakt",
+      "actual": "https://aivesti.rs/kontakt"
+    },
+    {
+      "route": "/kontakt",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/kontakt",
+      "actual": "https://aivesti.rs/kontakt"
+    },
+    {
+      "route": "/kontakt/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/kontakt",
+      "actual": "https://aivesti.rs/kontakt"
+    },
+    {
+      "route": "/kontakt/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/kontakt",
+      "actual": "https://aivesti.rs/kontakt"
+    },
+    {
+      "route": "/kontakt?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/kontakt",
+      "actual": "https://aivesti.rs/kontakt"
+    },
+    {
+      "route": "/kontakt?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/kontakt",
+      "actual": "https://aivesti.rs/kontakt"
+    },
+    {
+      "route": "/kontakt#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/kontakt",
+      "actual": "https://aivesti.rs/kontakt"
+    },
+    {
+      "route": "/kontakt#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/kontakt",
+      "actual": "https://aivesti.rs/kontakt"
+    },
+    {
+      "route": "/kontakt?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/kontakt",
+      "actual": "https://aivesti.rs/kontakt"
+    },
+    {
+      "route": "/kontakt?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/kontakt",
+      "actual": "https://aivesti.rs/kontakt"
+    },
+    {
+      "route": "/o-nama",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/o-nama",
+      "actual": "https://aivesti.rs/o-nama"
+    },
+    {
+      "route": "/o-nama",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/o-nama",
+      "actual": "https://aivesti.rs/o-nama"
+    },
+    {
+      "route": "/o-nama/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/o-nama",
+      "actual": "https://aivesti.rs/o-nama"
+    },
+    {
+      "route": "/o-nama/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/o-nama",
+      "actual": "https://aivesti.rs/o-nama"
+    },
+    {
+      "route": "/o-nama?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/o-nama",
+      "actual": "https://aivesti.rs/o-nama"
+    },
+    {
+      "route": "/o-nama?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/o-nama",
+      "actual": "https://aivesti.rs/o-nama"
+    },
+    {
+      "route": "/o-nama#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/o-nama",
+      "actual": "https://aivesti.rs/o-nama"
+    },
+    {
+      "route": "/o-nama#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/o-nama",
+      "actual": "https://aivesti.rs/o-nama"
+    },
+    {
+      "route": "/o-nama?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/o-nama",
+      "actual": "https://aivesti.rs/o-nama"
+    },
+    {
+      "route": "/o-nama?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/o-nama",
+      "actual": "https://aivesti.rs/o-nama"
+    },
+    {
+      "route": "/case-studies",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/case-studies",
+      "actual": "https://aivesti.rs/case-studies"
+    },
+    {
+      "route": "/case-studies",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/case-studies",
+      "actual": "https://aivesti.rs/case-studies"
+    },
+    {
+      "route": "/case-studies/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/case-studies",
+      "actual": "https://aivesti.rs/case-studies"
+    },
+    {
+      "route": "/case-studies/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/case-studies",
+      "actual": "https://aivesti.rs/case-studies"
+    },
+    {
+      "route": "/case-studies?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/case-studies",
+      "actual": "https://aivesti.rs/case-studies"
+    },
+    {
+      "route": "/case-studies?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/case-studies",
+      "actual": "https://aivesti.rs/case-studies"
+    },
+    {
+      "route": "/case-studies#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/case-studies",
+      "actual": "https://aivesti.rs/case-studies"
+    },
+    {
+      "route": "/case-studies#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/case-studies",
+      "actual": "https://aivesti.rs/case-studies"
+    },
+    {
+      "route": "/case-studies?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/case-studies",
+      "actual": "https://aivesti.rs/case-studies"
+    },
+    {
+      "route": "/case-studies?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/case-studies",
+      "actual": "https://aivesti.rs/case-studies"
+    },
+    {
+      "route": "/uslovi-koriscenja",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-koriscenja",
+      "actual": "https://aivesti.rs/uslovi-koriscenja"
+    },
+    {
+      "route": "/uslovi-koriscenja",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-koriscenja",
+      "actual": "https://aivesti.rs/uslovi-koriscenja"
+    },
+    {
+      "route": "/uslovi-koriscenja/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-koriscenja",
+      "actual": "https://aivesti.rs/uslovi-koriscenja"
+    },
+    {
+      "route": "/uslovi-koriscenja/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-koriscenja",
+      "actual": "https://aivesti.rs/uslovi-koriscenja"
+    },
+    {
+      "route": "/uslovi-koriscenja?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-koriscenja",
+      "actual": "https://aivesti.rs/uslovi-koriscenja"
+    },
+    {
+      "route": "/uslovi-koriscenja?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-koriscenja",
+      "actual": "https://aivesti.rs/uslovi-koriscenja"
+    },
+    {
+      "route": "/uslovi-koriscenja#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-koriscenja",
+      "actual": "https://aivesti.rs/uslovi-koriscenja"
+    },
+    {
+      "route": "/uslovi-koriscenja#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-koriscenja",
+      "actual": "https://aivesti.rs/uslovi-koriscenja"
+    },
+    {
+      "route": "/uslovi-koriscenja?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-koriscenja",
+      "actual": "https://aivesti.rs/uslovi-koriscenja"
+    },
+    {
+      "route": "/uslovi-koriscenja?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-koriscenja",
+      "actual": "https://aivesti.rs/uslovi-koriscenja"
+    },
+    {
+      "route": "/uslovi-kupovine",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-kupovine",
+      "actual": "https://aivesti.rs/uslovi-kupovine"
+    },
+    {
+      "route": "/uslovi-kupovine",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-kupovine",
+      "actual": "https://aivesti.rs/uslovi-kupovine"
+    },
+    {
+      "route": "/uslovi-kupovine/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-kupovine",
+      "actual": "https://aivesti.rs/uslovi-kupovine"
+    },
+    {
+      "route": "/uslovi-kupovine/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-kupovine",
+      "actual": "https://aivesti.rs/uslovi-kupovine"
+    },
+    {
+      "route": "/uslovi-kupovine?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-kupovine",
+      "actual": "https://aivesti.rs/uslovi-kupovine"
+    },
+    {
+      "route": "/uslovi-kupovine?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-kupovine",
+      "actual": "https://aivesti.rs/uslovi-kupovine"
+    },
+    {
+      "route": "/uslovi-kupovine#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-kupovine",
+      "actual": "https://aivesti.rs/uslovi-kupovine"
+    },
+    {
+      "route": "/uslovi-kupovine#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-kupovine",
+      "actual": "https://aivesti.rs/uslovi-kupovine"
+    },
+    {
+      "route": "/uslovi-kupovine?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-kupovine",
+      "actual": "https://aivesti.rs/uslovi-kupovine"
+    },
+    {
+      "route": "/uslovi-kupovine?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/uslovi-kupovine",
+      "actual": "https://aivesti.rs/uslovi-kupovine"
+    },
+    {
+      "route": "/nacin-placanja",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/nacin-placanja",
+      "actual": "https://aivesti.rs/nacin-placanja"
+    },
+    {
+      "route": "/nacin-placanja",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/nacin-placanja",
+      "actual": "https://aivesti.rs/nacin-placanja"
+    },
+    {
+      "route": "/nacin-placanja/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/nacin-placanja",
+      "actual": "https://aivesti.rs/nacin-placanja"
+    },
+    {
+      "route": "/nacin-placanja/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/nacin-placanja",
+      "actual": "https://aivesti.rs/nacin-placanja"
+    },
+    {
+      "route": "/nacin-placanja?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/nacin-placanja",
+      "actual": "https://aivesti.rs/nacin-placanja"
+    },
+    {
+      "route": "/nacin-placanja?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/nacin-placanja",
+      "actual": "https://aivesti.rs/nacin-placanja"
+    },
+    {
+      "route": "/nacin-placanja#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/nacin-placanja",
+      "actual": "https://aivesti.rs/nacin-placanja"
+    },
+    {
+      "route": "/nacin-placanja#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/nacin-placanja",
+      "actual": "https://aivesti.rs/nacin-placanja"
+    },
+    {
+      "route": "/nacin-placanja?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/nacin-placanja",
+      "actual": "https://aivesti.rs/nacin-placanja"
+    },
+    {
+      "route": "/nacin-placanja?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/nacin-placanja",
+      "actual": "https://aivesti.rs/nacin-placanja"
+    },
+    {
+      "route": "/dostava",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/dostava",
+      "actual": "https://aivesti.rs/dostava"
+    },
+    {
+      "route": "/dostava",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/dostava",
+      "actual": "https://aivesti.rs/dostava"
+    },
+    {
+      "route": "/dostava/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/dostava",
+      "actual": "https://aivesti.rs/dostava"
+    },
+    {
+      "route": "/dostava/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/dostava",
+      "actual": "https://aivesti.rs/dostava"
+    },
+    {
+      "route": "/dostava?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/dostava",
+      "actual": "https://aivesti.rs/dostava"
+    },
+    {
+      "route": "/dostava?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/dostava",
+      "actual": "https://aivesti.rs/dostava"
+    },
+    {
+      "route": "/dostava#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/dostava",
+      "actual": "https://aivesti.rs/dostava"
+    },
+    {
+      "route": "/dostava#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/dostava",
+      "actual": "https://aivesti.rs/dostava"
+    },
+    {
+      "route": "/dostava?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/dostava",
+      "actual": "https://aivesti.rs/dostava"
+    },
+    {
+      "route": "/dostava?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/dostava",
+      "actual": "https://aivesti.rs/dostava"
+    },
+    {
+      "route": "/politika-privatnosti",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/politika-privatnosti",
+      "actual": "https://aivesti.rs/politika-privatnosti"
+    },
+    {
+      "route": "/politika-privatnosti",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/politika-privatnosti",
+      "actual": "https://aivesti.rs/politika-privatnosti"
+    },
+    {
+      "route": "/politika-privatnosti/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/politika-privatnosti",
+      "actual": "https://aivesti.rs/politika-privatnosti"
+    },
+    {
+      "route": "/politika-privatnosti/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/politika-privatnosti",
+      "actual": "https://aivesti.rs/politika-privatnosti"
+    },
+    {
+      "route": "/politika-privatnosti?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/politika-privatnosti",
+      "actual": "https://aivesti.rs/politika-privatnosti"
+    },
+    {
+      "route": "/politika-privatnosti?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/politika-privatnosti",
+      "actual": "https://aivesti.rs/politika-privatnosti"
+    },
+    {
+      "route": "/politika-privatnosti#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/politika-privatnosti",
+      "actual": "https://aivesti.rs/politika-privatnosti"
+    },
+    {
+      "route": "/politika-privatnosti#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/politika-privatnosti",
+      "actual": "https://aivesti.rs/politika-privatnosti"
+    },
+    {
+      "route": "/politika-privatnosti?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/politika-privatnosti",
+      "actual": "https://aivesti.rs/politika-privatnosti"
+    },
+    {
+      "route": "/politika-privatnosti?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/politika-privatnosti",
+      "actual": "https://aivesti.rs/politika-privatnosti"
+    },
+    {
+      "route": "/blog",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/blog",
+      "actual": "https://aivesti.rs/blog"
+    },
+    {
+      "route": "/blog",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/blog",
+      "actual": "https://aivesti.rs/blog"
+    },
+    {
+      "route": "/blog/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/blog",
+      "actual": "https://aivesti.rs/blog"
+    },
+    {
+      "route": "/blog/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/blog",
+      "actual": "https://aivesti.rs/blog"
+    },
+    {
+      "route": "/blog?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/blog",
+      "actual": "https://aivesti.rs/blog"
+    },
+    {
+      "route": "/blog?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/blog",
+      "actual": "https://aivesti.rs/blog"
+    },
+    {
+      "route": "/blog#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/blog",
+      "actual": "https://aivesti.rs/blog"
+    },
+    {
+      "route": "/blog#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/blog",
+      "actual": "https://aivesti.rs/blog"
+    },
+    {
+      "route": "/blog?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/blog",
+      "actual": "https://aivesti.rs/blog"
+    },
+    {
+      "route": "/blog?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/blog",
+      "actual": "https://aivesti.rs/blog"
+    },
+    {
+      "route": "/industrije/e-commerce",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/e-commerce",
+      "actual": "https://aivesti.rs/industrije/e-commerce"
+    },
+    {
+      "route": "/industrije/e-commerce",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/e-commerce",
+      "actual": "https://aivesti.rs/industrije/e-commerce"
+    },
+    {
+      "route": "/industrije/e-commerce/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/e-commerce",
+      "actual": "https://aivesti.rs/industrije/e-commerce"
+    },
+    {
+      "route": "/industrije/e-commerce/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/e-commerce",
+      "actual": "https://aivesti.rs/industrije/e-commerce"
+    },
+    {
+      "route": "/industrije/e-commerce?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/e-commerce",
+      "actual": "https://aivesti.rs/industrije/e-commerce"
+    },
+    {
+      "route": "/industrije/e-commerce?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/e-commerce",
+      "actual": "https://aivesti.rs/industrije/e-commerce"
+    },
+    {
+      "route": "/industrije/e-commerce#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/e-commerce",
+      "actual": "https://aivesti.rs/industrije/e-commerce"
+    },
+    {
+      "route": "/industrije/e-commerce#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/e-commerce",
+      "actual": "https://aivesti.rs/industrije/e-commerce"
+    },
+    {
+      "route": "/industrije/e-commerce?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/e-commerce",
+      "actual": "https://aivesti.rs/industrije/e-commerce"
+    },
+    {
+      "route": "/industrije/e-commerce?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/e-commerce",
+      "actual": "https://aivesti.rs/industrije/e-commerce"
+    },
+    {
+      "route": "/industrije/saas",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/saas",
+      "actual": "https://aivesti.rs/industrije/saas"
+    },
+    {
+      "route": "/industrije/saas",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/saas",
+      "actual": "https://aivesti.rs/industrije/saas"
+    },
+    {
+      "route": "/industrije/saas/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/saas",
+      "actual": "https://aivesti.rs/industrije/saas"
+    },
+    {
+      "route": "/industrije/saas/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/saas",
+      "actual": "https://aivesti.rs/industrije/saas"
+    },
+    {
+      "route": "/industrije/saas?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/saas",
+      "actual": "https://aivesti.rs/industrije/saas"
+    },
+    {
+      "route": "/industrije/saas?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/saas",
+      "actual": "https://aivesti.rs/industrije/saas"
+    },
+    {
+      "route": "/industrije/saas#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/saas",
+      "actual": "https://aivesti.rs/industrije/saas"
+    },
+    {
+      "route": "/industrije/saas#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/saas",
+      "actual": "https://aivesti.rs/industrije/saas"
+    },
+    {
+      "route": "/industrije/saas?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/saas",
+      "actual": "https://aivesti.rs/industrije/saas"
+    },
+    {
+      "route": "/industrije/saas?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/saas",
+      "actual": "https://aivesti.rs/industrije/saas"
+    },
+    {
+      "route": "/industrije/lokalni-biznisi",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/lokalni-biznisi",
+      "actual": "https://aivesti.rs/industrije/lokalni-biznisi"
+    },
+    {
+      "route": "/industrije/lokalni-biznisi",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/lokalni-biznisi",
+      "actual": "https://aivesti.rs/industrije/lokalni-biznisi"
+    },
+    {
+      "route": "/industrije/lokalni-biznisi/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/lokalni-biznisi",
+      "actual": "https://aivesti.rs/industrije/lokalni-biznisi"
+    },
+    {
+      "route": "/industrije/lokalni-biznisi/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/lokalni-biznisi",
+      "actual": "https://aivesti.rs/industrije/lokalni-biznisi"
+    },
+    {
+      "route": "/industrije/lokalni-biznisi?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/lokalni-biznisi",
+      "actual": "https://aivesti.rs/industrije/lokalni-biznisi"
+    },
+    {
+      "route": "/industrije/lokalni-biznisi?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/lokalni-biznisi",
+      "actual": "https://aivesti.rs/industrije/lokalni-biznisi"
+    },
+    {
+      "route": "/industrije/lokalni-biznisi#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/lokalni-biznisi",
+      "actual": "https://aivesti.rs/industrije/lokalni-biznisi"
+    },
+    {
+      "route": "/industrije/lokalni-biznisi#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/lokalni-biznisi",
+      "actual": "https://aivesti.rs/industrije/lokalni-biznisi"
+    },
+    {
+      "route": "/industrije/lokalni-biznisi?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/lokalni-biznisi",
+      "actual": "https://aivesti.rs/industrije/lokalni-biznisi"
+    },
+    {
+      "route": "/industrije/lokalni-biznisi?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/lokalni-biznisi",
+      "actual": "https://aivesti.rs/industrije/lokalni-biznisi"
+    },
+    {
+      "route": "/industrije/startapovi",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/startapovi",
+      "actual": "https://aivesti.rs/industrije/startapovi"
+    },
+    {
+      "route": "/industrije/startapovi",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/startapovi",
+      "actual": "https://aivesti.rs/industrije/startapovi"
+    },
+    {
+      "route": "/industrije/startapovi/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/startapovi",
+      "actual": "https://aivesti.rs/industrije/startapovi"
+    },
+    {
+      "route": "/industrije/startapovi/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/startapovi",
+      "actual": "https://aivesti.rs/industrije/startapovi"
+    },
+    {
+      "route": "/industrije/startapovi?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/startapovi",
+      "actual": "https://aivesti.rs/industrije/startapovi"
+    },
+    {
+      "route": "/industrije/startapovi?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/startapovi",
+      "actual": "https://aivesti.rs/industrije/startapovi"
+    },
+    {
+      "route": "/industrije/startapovi#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/startapovi",
+      "actual": "https://aivesti.rs/industrije/startapovi"
+    },
+    {
+      "route": "/industrije/startapovi#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/startapovi",
+      "actual": "https://aivesti.rs/industrije/startapovi"
+    },
+    {
+      "route": "/industrije/startapovi?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/industrije/startapovi",
+      "actual": "https://aivesti.rs/industrije/startapovi"
+    },
+    {
+      "route": "/industrije/startapovi?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/industrije/startapovi",
+      "actual": "https://aivesti.rs/industrije/startapovi"
+    },
+    {
+      "route": "/alati/roi-kalkulator",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/alati/roi-kalkulator",
+      "actual": "https://aivesti.rs/alati/roi-kalkulator"
+    },
+    {
+      "route": "/alati/roi-kalkulator",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/alati/roi-kalkulator",
+      "actual": "https://aivesti.rs/alati/roi-kalkulator"
+    },
+    {
+      "route": "/alati/roi-kalkulator/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/alati/roi-kalkulator",
+      "actual": "https://aivesti.rs/alati/roi-kalkulator"
+    },
+    {
+      "route": "/alati/roi-kalkulator/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/alati/roi-kalkulator",
+      "actual": "https://aivesti.rs/alati/roi-kalkulator"
+    },
+    {
+      "route": "/alati/roi-kalkulator?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/alati/roi-kalkulator",
+      "actual": "https://aivesti.rs/alati/roi-kalkulator"
+    },
+    {
+      "route": "/alati/roi-kalkulator?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/alati/roi-kalkulator",
+      "actual": "https://aivesti.rs/alati/roi-kalkulator"
+    },
+    {
+      "route": "/alati/roi-kalkulator#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/alati/roi-kalkulator",
+      "actual": "https://aivesti.rs/alati/roi-kalkulator"
+    },
+    {
+      "route": "/alati/roi-kalkulator#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/alati/roi-kalkulator",
+      "actual": "https://aivesti.rs/alati/roi-kalkulator"
+    },
+    {
+      "route": "/alati/roi-kalkulator?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/alati/roi-kalkulator",
+      "actual": "https://aivesti.rs/alati/roi-kalkulator"
+    },
+    {
+      "route": "/alati/roi-kalkulator?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/alati/roi-kalkulator",
+      "actual": "https://aivesti.rs/alati/roi-kalkulator"
+    },
+    {
+      "route": "/cene-izrade-sajta",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cene-izrade-sajta",
+      "actual": "https://aivesti.rs/cene-izrade-sajta"
+    },
+    {
+      "route": "/cene-izrade-sajta",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cene-izrade-sajta",
+      "actual": "https://aivesti.rs/cene-izrade-sajta"
+    },
+    {
+      "route": "/cene-izrade-sajta/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cene-izrade-sajta",
+      "actual": "https://aivesti.rs/cene-izrade-sajta"
+    },
+    {
+      "route": "/cene-izrade-sajta/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cene-izrade-sajta",
+      "actual": "https://aivesti.rs/cene-izrade-sajta"
+    },
+    {
+      "route": "/cene-izrade-sajta?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cene-izrade-sajta",
+      "actual": "https://aivesti.rs/cene-izrade-sajta"
+    },
+    {
+      "route": "/cene-izrade-sajta?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cene-izrade-sajta",
+      "actual": "https://aivesti.rs/cene-izrade-sajta"
+    },
+    {
+      "route": "/cene-izrade-sajta#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cene-izrade-sajta",
+      "actual": "https://aivesti.rs/cene-izrade-sajta"
+    },
+    {
+      "route": "/cene-izrade-sajta#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cene-izrade-sajta",
+      "actual": "https://aivesti.rs/cene-izrade-sajta"
+    },
+    {
+      "route": "/cene-izrade-sajta?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cene-izrade-sajta",
+      "actual": "https://aivesti.rs/cene-izrade-sajta"
+    },
+    {
+      "route": "/cene-izrade-sajta?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cene-izrade-sajta",
+      "actual": "https://aivesti.rs/cene-izrade-sajta"
+    },
+    {
+      "route": "/agencija-vs-freelancer",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/agencija-vs-freelancer",
+      "actual": "https://aivesti.rs/agencija-vs-freelancer"
+    },
+    {
+      "route": "/agencija-vs-freelancer",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/agencija-vs-freelancer",
+      "actual": "https://aivesti.rs/agencija-vs-freelancer"
+    },
+    {
+      "route": "/agencija-vs-freelancer/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/agencija-vs-freelancer",
+      "actual": "https://aivesti.rs/agencija-vs-freelancer"
+    },
+    {
+      "route": "/agencija-vs-freelancer/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/agencija-vs-freelancer",
+      "actual": "https://aivesti.rs/agencija-vs-freelancer"
+    },
+    {
+      "route": "/agencija-vs-freelancer?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/agencija-vs-freelancer",
+      "actual": "https://aivesti.rs/agencija-vs-freelancer"
+    },
+    {
+      "route": "/agencija-vs-freelancer?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/agencija-vs-freelancer",
+      "actual": "https://aivesti.rs/agencija-vs-freelancer"
+    },
+    {
+      "route": "/agencija-vs-freelancer#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/agencija-vs-freelancer",
+      "actual": "https://aivesti.rs/agencija-vs-freelancer"
+    },
+    {
+      "route": "/agencija-vs-freelancer#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/agencija-vs-freelancer",
+      "actual": "https://aivesti.rs/agencija-vs-freelancer"
+    },
+    {
+      "route": "/agencija-vs-freelancer?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/agencija-vs-freelancer",
+      "actual": "https://aivesti.rs/agencija-vs-freelancer"
+    },
+    {
+      "route": "/agencija-vs-freelancer?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/agencija-vs-freelancer",
+      "actual": "https://aivesti.rs/agencija-vs-freelancer"
+    },
+    {
+      "route": "/cene-digitalnog-marketinga",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cene-digitalnog-marketinga",
+      "actual": "https://aivesti.rs/cene-digitalnog-marketinga"
+    },
+    {
+      "route": "/cene-digitalnog-marketinga",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cene-digitalnog-marketinga",
+      "actual": "https://aivesti.rs/cene-digitalnog-marketinga"
+    },
+    {
+      "route": "/cene-digitalnog-marketinga/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cene-digitalnog-marketinga",
+      "actual": "https://aivesti.rs/cene-digitalnog-marketinga"
+    },
+    {
+      "route": "/cene-digitalnog-marketinga/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cene-digitalnog-marketinga",
+      "actual": "https://aivesti.rs/cene-digitalnog-marketinga"
+    },
+    {
+      "route": "/cene-digitalnog-marketinga?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cene-digitalnog-marketinga",
+      "actual": "https://aivesti.rs/cene-digitalnog-marketinga"
+    },
+    {
+      "route": "/cene-digitalnog-marketinga?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cene-digitalnog-marketinga",
+      "actual": "https://aivesti.rs/cene-digitalnog-marketinga"
+    },
+    {
+      "route": "/cene-digitalnog-marketinga#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cene-digitalnog-marketinga",
+      "actual": "https://aivesti.rs/cene-digitalnog-marketinga"
+    },
+    {
+      "route": "/cene-digitalnog-marketinga#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cene-digitalnog-marketinga",
+      "actual": "https://aivesti.rs/cene-digitalnog-marketinga"
+    },
+    {
+      "route": "/cene-digitalnog-marketinga?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/cene-digitalnog-marketinga",
+      "actual": "https://aivesti.rs/cene-digitalnog-marketinga"
+    },
+    {
+      "route": "/cene-digitalnog-marketinga?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/cene-digitalnog-marketinga",
+      "actual": "https://aivesti.rs/cene-digitalnog-marketinga"
+    },
+    {
+      "route": "/marketing-agencija-novi-sad",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-sad",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-sad"
+    },
+    {
+      "route": "/marketing-agencija-novi-sad",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-sad",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-sad"
+    },
+    {
+      "route": "/marketing-agencija-novi-sad/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-sad",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-sad"
+    },
+    {
+      "route": "/marketing-agencija-novi-sad/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-sad",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-sad"
+    },
+    {
+      "route": "/marketing-agencija-novi-sad?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-sad",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-sad"
+    },
+    {
+      "route": "/marketing-agencija-novi-sad?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-sad",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-sad"
+    },
+    {
+      "route": "/marketing-agencija-novi-sad#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-sad",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-sad"
+    },
+    {
+      "route": "/marketing-agencija-novi-sad#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-sad",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-sad"
+    },
+    {
+      "route": "/marketing-agencija-novi-sad?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-sad",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-sad"
+    },
+    {
+      "route": "/marketing-agencija-novi-sad?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-sad",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-sad"
+    },
+    {
+      "route": "/web-shop-nema-prodaju",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/web-shop-nema-prodaju",
+      "actual": "https://aivesti.rs/web-shop-nema-prodaju"
+    },
+    {
+      "route": "/web-shop-nema-prodaju",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/web-shop-nema-prodaju",
+      "actual": "https://aivesti.rs/web-shop-nema-prodaju"
+    },
+    {
+      "route": "/web-shop-nema-prodaju/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/web-shop-nema-prodaju",
+      "actual": "https://aivesti.rs/web-shop-nema-prodaju"
+    },
+    {
+      "route": "/web-shop-nema-prodaju/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/web-shop-nema-prodaju",
+      "actual": "https://aivesti.rs/web-shop-nema-prodaju"
+    },
+    {
+      "route": "/web-shop-nema-prodaju?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/web-shop-nema-prodaju",
+      "actual": "https://aivesti.rs/web-shop-nema-prodaju"
+    },
+    {
+      "route": "/web-shop-nema-prodaju?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/web-shop-nema-prodaju",
+      "actual": "https://aivesti.rs/web-shop-nema-prodaju"
+    },
+    {
+      "route": "/web-shop-nema-prodaju#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/web-shop-nema-prodaju",
+      "actual": "https://aivesti.rs/web-shop-nema-prodaju"
+    },
+    {
+      "route": "/web-shop-nema-prodaju#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/web-shop-nema-prodaju",
+      "actual": "https://aivesti.rs/web-shop-nema-prodaju"
+    },
+    {
+      "route": "/web-shop-nema-prodaju?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/web-shop-nema-prodaju",
+      "actual": "https://aivesti.rs/web-shop-nema-prodaju"
+    },
+    {
+      "route": "/web-shop-nema-prodaju?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/web-shop-nema-prodaju",
+      "actual": "https://aivesti.rs/web-shop-nema-prodaju"
+    },
+    {
+      "route": "/koliko-kosta-facebook-reklama",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/koliko-kosta-facebook-reklama",
+      "actual": "https://aivesti.rs/koliko-kosta-facebook-reklama"
+    },
+    {
+      "route": "/koliko-kosta-facebook-reklama",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/koliko-kosta-facebook-reklama",
+      "actual": "https://aivesti.rs/koliko-kosta-facebook-reklama"
+    },
+    {
+      "route": "/koliko-kosta-facebook-reklama/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/koliko-kosta-facebook-reklama",
+      "actual": "https://aivesti.rs/koliko-kosta-facebook-reklama"
+    },
+    {
+      "route": "/koliko-kosta-facebook-reklama/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/koliko-kosta-facebook-reklama",
+      "actual": "https://aivesti.rs/koliko-kosta-facebook-reklama"
+    },
+    {
+      "route": "/koliko-kosta-facebook-reklama?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/koliko-kosta-facebook-reklama",
+      "actual": "https://aivesti.rs/koliko-kosta-facebook-reklama"
+    },
+    {
+      "route": "/koliko-kosta-facebook-reklama?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/koliko-kosta-facebook-reklama",
+      "actual": "https://aivesti.rs/koliko-kosta-facebook-reklama"
+    },
+    {
+      "route": "/koliko-kosta-facebook-reklama#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/koliko-kosta-facebook-reklama",
+      "actual": "https://aivesti.rs/koliko-kosta-facebook-reklama"
+    },
+    {
+      "route": "/koliko-kosta-facebook-reklama#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/koliko-kosta-facebook-reklama",
+      "actual": "https://aivesti.rs/koliko-kosta-facebook-reklama"
+    },
+    {
+      "route": "/koliko-kosta-facebook-reklama?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/koliko-kosta-facebook-reklama",
+      "actual": "https://aivesti.rs/koliko-kosta-facebook-reklama"
+    },
+    {
+      "route": "/koliko-kosta-facebook-reklama?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/koliko-kosta-facebook-reklama",
+      "actual": "https://aivesti.rs/koliko-kosta-facebook-reklama"
+    },
+    {
+      "route": "/google-reklame-cena",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/google-reklame-cena",
+      "actual": "https://aivesti.rs/google-reklame-cena"
+    },
+    {
+      "route": "/google-reklame-cena",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/google-reklame-cena",
+      "actual": "https://aivesti.rs/google-reklame-cena"
+    },
+    {
+      "route": "/google-reklame-cena/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/google-reklame-cena",
+      "actual": "https://aivesti.rs/google-reklame-cena"
+    },
+    {
+      "route": "/google-reklame-cena/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/google-reklame-cena",
+      "actual": "https://aivesti.rs/google-reklame-cena"
+    },
+    {
+      "route": "/google-reklame-cena?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/google-reklame-cena",
+      "actual": "https://aivesti.rs/google-reklame-cena"
+    },
+    {
+      "route": "/google-reklame-cena?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/google-reklame-cena",
+      "actual": "https://aivesti.rs/google-reklame-cena"
+    },
+    {
+      "route": "/google-reklame-cena#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/google-reklame-cena",
+      "actual": "https://aivesti.rs/google-reklame-cena"
+    },
+    {
+      "route": "/google-reklame-cena#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/google-reklame-cena",
+      "actual": "https://aivesti.rs/google-reklame-cena"
+    },
+    {
+      "route": "/google-reklame-cena?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/google-reklame-cena",
+      "actual": "https://aivesti.rs/google-reklame-cena"
+    },
+    {
+      "route": "/google-reklame-cena?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/google-reklame-cena",
+      "actual": "https://aivesti.rs/google-reklame-cena"
+    },
+    {
+      "route": "/instagram-reklame-cena",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/instagram-reklame-cena",
+      "actual": "https://aivesti.rs/instagram-reklame-cena"
+    },
+    {
+      "route": "/instagram-reklame-cena",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/instagram-reklame-cena",
+      "actual": "https://aivesti.rs/instagram-reklame-cena"
+    },
+    {
+      "route": "/instagram-reklame-cena/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/instagram-reklame-cena",
+      "actual": "https://aivesti.rs/instagram-reklame-cena"
+    },
+    {
+      "route": "/instagram-reklame-cena/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/instagram-reklame-cena",
+      "actual": "https://aivesti.rs/instagram-reklame-cena"
+    },
+    {
+      "route": "/instagram-reklame-cena?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/instagram-reklame-cena",
+      "actual": "https://aivesti.rs/instagram-reklame-cena"
+    },
+    {
+      "route": "/instagram-reklame-cena?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/instagram-reklame-cena",
+      "actual": "https://aivesti.rs/instagram-reklame-cena"
+    },
+    {
+      "route": "/instagram-reklame-cena#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/instagram-reklame-cena",
+      "actual": "https://aivesti.rs/instagram-reklame-cena"
+    },
+    {
+      "route": "/instagram-reklame-cena#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/instagram-reklame-cena",
+      "actual": "https://aivesti.rs/instagram-reklame-cena"
+    },
+    {
+      "route": "/instagram-reklame-cena?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/instagram-reklame-cena",
+      "actual": "https://aivesti.rs/instagram-reklame-cena"
+    },
+    {
+      "route": "/instagram-reklame-cena?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/instagram-reklame-cena",
+      "actual": "https://aivesti.rs/instagram-reklame-cena"
+    },
+    {
+      "route": "/izrada-wordpress-sajta-cena",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/izrada-wordpress-sajta-cena",
+      "actual": "https://aivesti.rs/izrada-wordpress-sajta-cena"
+    },
+    {
+      "route": "/izrada-wordpress-sajta-cena",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/izrada-wordpress-sajta-cena",
+      "actual": "https://aivesti.rs/izrada-wordpress-sajta-cena"
+    },
+    {
+      "route": "/izrada-wordpress-sajta-cena/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/izrada-wordpress-sajta-cena",
+      "actual": "https://aivesti.rs/izrada-wordpress-sajta-cena"
+    },
+    {
+      "route": "/izrada-wordpress-sajta-cena/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/izrada-wordpress-sajta-cena",
+      "actual": "https://aivesti.rs/izrada-wordpress-sajta-cena"
+    },
+    {
+      "route": "/izrada-wordpress-sajta-cena?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/izrada-wordpress-sajta-cena",
+      "actual": "https://aivesti.rs/izrada-wordpress-sajta-cena"
+    },
+    {
+      "route": "/izrada-wordpress-sajta-cena?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/izrada-wordpress-sajta-cena",
+      "actual": "https://aivesti.rs/izrada-wordpress-sajta-cena"
+    },
+    {
+      "route": "/izrada-wordpress-sajta-cena#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/izrada-wordpress-sajta-cena",
+      "actual": "https://aivesti.rs/izrada-wordpress-sajta-cena"
+    },
+    {
+      "route": "/izrada-wordpress-sajta-cena#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/izrada-wordpress-sajta-cena",
+      "actual": "https://aivesti.rs/izrada-wordpress-sajta-cena"
+    },
+    {
+      "route": "/izrada-wordpress-sajta-cena?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/izrada-wordpress-sajta-cena",
+      "actual": "https://aivesti.rs/izrada-wordpress-sajta-cena"
+    },
+    {
+      "route": "/izrada-wordpress-sajta-cena?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/izrada-wordpress-sajta-cena",
+      "actual": "https://aivesti.rs/izrada-wordpress-sajta-cena"
+    },
+    {
+      "route": "/marketing-agencija-zrenjanin",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-zrenjanin",
+      "actual": "https://aivesti.rs/marketing-agencija-zrenjanin"
+    },
+    {
+      "route": "/marketing-agencija-zrenjanin",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-zrenjanin",
+      "actual": "https://aivesti.rs/marketing-agencija-zrenjanin"
+    },
+    {
+      "route": "/marketing-agencija-zrenjanin/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-zrenjanin",
+      "actual": "https://aivesti.rs/marketing-agencija-zrenjanin"
+    },
+    {
+      "route": "/marketing-agencija-zrenjanin/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-zrenjanin",
+      "actual": "https://aivesti.rs/marketing-agencija-zrenjanin"
+    },
+    {
+      "route": "/marketing-agencija-zrenjanin?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-zrenjanin",
+      "actual": "https://aivesti.rs/marketing-agencija-zrenjanin"
+    },
+    {
+      "route": "/marketing-agencija-zrenjanin?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-zrenjanin",
+      "actual": "https://aivesti.rs/marketing-agencija-zrenjanin"
+    },
+    {
+      "route": "/marketing-agencija-zrenjanin#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-zrenjanin",
+      "actual": "https://aivesti.rs/marketing-agencija-zrenjanin"
+    },
+    {
+      "route": "/marketing-agencija-zrenjanin#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-zrenjanin",
+      "actual": "https://aivesti.rs/marketing-agencija-zrenjanin"
+    },
+    {
+      "route": "/marketing-agencija-zrenjanin?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-zrenjanin",
+      "actual": "https://aivesti.rs/marketing-agencija-zrenjanin"
+    },
+    {
+      "route": "/marketing-agencija-zrenjanin?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-zrenjanin",
+      "actual": "https://aivesti.rs/marketing-agencija-zrenjanin"
+    },
+    {
+      "route": "/seo-optimizacija-cena",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/seo-optimizacija-cena",
+      "actual": "https://aivesti.rs/seo-optimizacija-cena"
+    },
+    {
+      "route": "/seo-optimizacija-cena",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/seo-optimizacija-cena",
+      "actual": "https://aivesti.rs/seo-optimizacija-cena"
+    },
+    {
+      "route": "/seo-optimizacija-cena/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/seo-optimizacija-cena",
+      "actual": "https://aivesti.rs/seo-optimizacija-cena"
+    },
+    {
+      "route": "/seo-optimizacija-cena/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/seo-optimizacija-cena",
+      "actual": "https://aivesti.rs/seo-optimizacija-cena"
+    },
+    {
+      "route": "/seo-optimizacija-cena?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/seo-optimizacija-cena",
+      "actual": "https://aivesti.rs/seo-optimizacija-cena"
+    },
+    {
+      "route": "/seo-optimizacija-cena?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/seo-optimizacija-cena",
+      "actual": "https://aivesti.rs/seo-optimizacija-cena"
+    },
+    {
+      "route": "/seo-optimizacija-cena#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/seo-optimizacija-cena",
+      "actual": "https://aivesti.rs/seo-optimizacija-cena"
+    },
+    {
+      "route": "/seo-optimizacija-cena#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/seo-optimizacija-cena",
+      "actual": "https://aivesti.rs/seo-optimizacija-cena"
+    },
+    {
+      "route": "/seo-optimizacija-cena?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/seo-optimizacija-cena",
+      "actual": "https://aivesti.rs/seo-optimizacija-cena"
+    },
+    {
+      "route": "/seo-optimizacija-cena?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/seo-optimizacija-cena",
+      "actual": "https://aivesti.rs/seo-optimizacija-cena"
+    },
+    {
+      "route": "/marketing-agencija-beograd",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-beograd",
+      "actual": "https://aivesti.rs/marketing-agencija-beograd"
+    },
+    {
+      "route": "/marketing-agencija-beograd",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-beograd",
+      "actual": "https://aivesti.rs/marketing-agencija-beograd"
+    },
+    {
+      "route": "/marketing-agencija-beograd/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-beograd",
+      "actual": "https://aivesti.rs/marketing-agencija-beograd"
+    },
+    {
+      "route": "/marketing-agencija-beograd/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-beograd",
+      "actual": "https://aivesti.rs/marketing-agencija-beograd"
+    },
+    {
+      "route": "/marketing-agencija-beograd?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-beograd",
+      "actual": "https://aivesti.rs/marketing-agencija-beograd"
+    },
+    {
+      "route": "/marketing-agencija-beograd?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-beograd",
+      "actual": "https://aivesti.rs/marketing-agencija-beograd"
+    },
+    {
+      "route": "/marketing-agencija-beograd#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-beograd",
+      "actual": "https://aivesti.rs/marketing-agencija-beograd"
+    },
+    {
+      "route": "/marketing-agencija-beograd#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-beograd",
+      "actual": "https://aivesti.rs/marketing-agencija-beograd"
+    },
+    {
+      "route": "/marketing-agencija-beograd?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-beograd",
+      "actual": "https://aivesti.rs/marketing-agencija-beograd"
+    },
+    {
+      "route": "/marketing-agencija-beograd?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-beograd",
+      "actual": "https://aivesti.rs/marketing-agencija-beograd"
+    },
+    {
+      "route": "/facebook-oglasi-ne-rade",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/facebook-oglasi-ne-rade",
+      "actual": "https://aivesti.rs/facebook-oglasi-ne-rade"
+    },
+    {
+      "route": "/facebook-oglasi-ne-rade",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/facebook-oglasi-ne-rade",
+      "actual": "https://aivesti.rs/facebook-oglasi-ne-rade"
+    },
+    {
+      "route": "/facebook-oglasi-ne-rade/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/facebook-oglasi-ne-rade",
+      "actual": "https://aivesti.rs/facebook-oglasi-ne-rade"
+    },
+    {
+      "route": "/facebook-oglasi-ne-rade/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/facebook-oglasi-ne-rade",
+      "actual": "https://aivesti.rs/facebook-oglasi-ne-rade"
+    },
+    {
+      "route": "/facebook-oglasi-ne-rade?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/facebook-oglasi-ne-rade",
+      "actual": "https://aivesti.rs/facebook-oglasi-ne-rade"
+    },
+    {
+      "route": "/facebook-oglasi-ne-rade?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/facebook-oglasi-ne-rade",
+      "actual": "https://aivesti.rs/facebook-oglasi-ne-rade"
+    },
+    {
+      "route": "/facebook-oglasi-ne-rade#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/facebook-oglasi-ne-rade",
+      "actual": "https://aivesti.rs/facebook-oglasi-ne-rade"
+    },
+    {
+      "route": "/facebook-oglasi-ne-rade#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/facebook-oglasi-ne-rade",
+      "actual": "https://aivesti.rs/facebook-oglasi-ne-rade"
+    },
+    {
+      "route": "/facebook-oglasi-ne-rade?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/facebook-oglasi-ne-rade",
+      "actual": "https://aivesti.rs/facebook-oglasi-ne-rade"
+    },
+    {
+      "route": "/facebook-oglasi-ne-rade?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/facebook-oglasi-ne-rade",
+      "actual": "https://aivesti.rs/facebook-oglasi-ne-rade"
+    },
+    {
+      "route": "/fiksna-naknada-vs-revenue-share",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/fiksna-naknada-vs-revenue-share",
+      "actual": "https://aivesti.rs/fiksna-naknada-vs-revenue-share"
+    },
+    {
+      "route": "/fiksna-naknada-vs-revenue-share",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/fiksna-naknada-vs-revenue-share",
+      "actual": "https://aivesti.rs/fiksna-naknada-vs-revenue-share"
+    },
+    {
+      "route": "/fiksna-naknada-vs-revenue-share/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/fiksna-naknada-vs-revenue-share",
+      "actual": "https://aivesti.rs/fiksna-naknada-vs-revenue-share"
+    },
+    {
+      "route": "/fiksna-naknada-vs-revenue-share/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/fiksna-naknada-vs-revenue-share",
+      "actual": "https://aivesti.rs/fiksna-naknada-vs-revenue-share"
+    },
+    {
+      "route": "/fiksna-naknada-vs-revenue-share?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/fiksna-naknada-vs-revenue-share",
+      "actual": "https://aivesti.rs/fiksna-naknada-vs-revenue-share"
+    },
+    {
+      "route": "/fiksna-naknada-vs-revenue-share?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/fiksna-naknada-vs-revenue-share",
+      "actual": "https://aivesti.rs/fiksna-naknada-vs-revenue-share"
+    },
+    {
+      "route": "/fiksna-naknada-vs-revenue-share#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/fiksna-naknada-vs-revenue-share",
+      "actual": "https://aivesti.rs/fiksna-naknada-vs-revenue-share"
+    },
+    {
+      "route": "/fiksna-naknada-vs-revenue-share#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/fiksna-naknada-vs-revenue-share",
+      "actual": "https://aivesti.rs/fiksna-naknada-vs-revenue-share"
+    },
+    {
+      "route": "/fiksna-naknada-vs-revenue-share?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/fiksna-naknada-vs-revenue-share",
+      "actual": "https://aivesti.rs/fiksna-naknada-vs-revenue-share"
+    },
+    {
+      "route": "/fiksna-naknada-vs-revenue-share?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/fiksna-naknada-vs-revenue-share",
+      "actual": "https://aivesti.rs/fiksna-naknada-vs-revenue-share"
+    },
+    {
+      "route": "/in-house-tim-vs-agencija",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/in-house-tim-vs-agencija",
+      "actual": "https://aivesti.rs/in-house-tim-vs-agencija"
+    },
+    {
+      "route": "/in-house-tim-vs-agencija",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/in-house-tim-vs-agencija",
+      "actual": "https://aivesti.rs/in-house-tim-vs-agencija"
+    },
+    {
+      "route": "/in-house-tim-vs-agencija/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/in-house-tim-vs-agencija",
+      "actual": "https://aivesti.rs/in-house-tim-vs-agencija"
+    },
+    {
+      "route": "/in-house-tim-vs-agencija/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/in-house-tim-vs-agencija",
+      "actual": "https://aivesti.rs/in-house-tim-vs-agencija"
+    },
+    {
+      "route": "/in-house-tim-vs-agencija?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/in-house-tim-vs-agencija",
+      "actual": "https://aivesti.rs/in-house-tim-vs-agencija"
+    },
+    {
+      "route": "/in-house-tim-vs-agencija?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/in-house-tim-vs-agencija",
+      "actual": "https://aivesti.rs/in-house-tim-vs-agencija"
+    },
+    {
+      "route": "/in-house-tim-vs-agencija#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/in-house-tim-vs-agencija",
+      "actual": "https://aivesti.rs/in-house-tim-vs-agencija"
+    },
+    {
+      "route": "/in-house-tim-vs-agencija#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/in-house-tim-vs-agencija",
+      "actual": "https://aivesti.rs/in-house-tim-vs-agencija"
+    },
+    {
+      "route": "/in-house-tim-vs-agencija?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/in-house-tim-vs-agencija",
+      "actual": "https://aivesti.rs/in-house-tim-vs-agencija"
+    },
+    {
+      "route": "/in-house-tim-vs-agencija?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/in-house-tim-vs-agencija",
+      "actual": "https://aivesti.rs/in-house-tim-vs-agencija"
+    },
+    {
+      "route": "/marketing-za-restorane",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-restorane",
+      "actual": "https://aivesti.rs/marketing-za-restorane"
+    },
+    {
+      "route": "/marketing-za-restorane",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-restorane",
+      "actual": "https://aivesti.rs/marketing-za-restorane"
+    },
+    {
+      "route": "/marketing-za-restorane/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-restorane",
+      "actual": "https://aivesti.rs/marketing-za-restorane"
+    },
+    {
+      "route": "/marketing-za-restorane/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-restorane",
+      "actual": "https://aivesti.rs/marketing-za-restorane"
+    },
+    {
+      "route": "/marketing-za-restorane?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-restorane",
+      "actual": "https://aivesti.rs/marketing-za-restorane"
+    },
+    {
+      "route": "/marketing-za-restorane?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-restorane",
+      "actual": "https://aivesti.rs/marketing-za-restorane"
+    },
+    {
+      "route": "/marketing-za-restorane#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-restorane",
+      "actual": "https://aivesti.rs/marketing-za-restorane"
+    },
+    {
+      "route": "/marketing-za-restorane#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-restorane",
+      "actual": "https://aivesti.rs/marketing-za-restorane"
+    },
+    {
+      "route": "/marketing-za-restorane?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-restorane",
+      "actual": "https://aivesti.rs/marketing-za-restorane"
+    },
+    {
+      "route": "/marketing-za-restorane?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-restorane",
+      "actual": "https://aivesti.rs/marketing-za-restorane"
+    },
+    {
+      "route": "/marketing-za-stomatologe",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-stomatologe",
+      "actual": "https://aivesti.rs/marketing-za-stomatologe"
+    },
+    {
+      "route": "/marketing-za-stomatologe",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-stomatologe",
+      "actual": "https://aivesti.rs/marketing-za-stomatologe"
+    },
+    {
+      "route": "/marketing-za-stomatologe/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-stomatologe",
+      "actual": "https://aivesti.rs/marketing-za-stomatologe"
+    },
+    {
+      "route": "/marketing-za-stomatologe/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-stomatologe",
+      "actual": "https://aivesti.rs/marketing-za-stomatologe"
+    },
+    {
+      "route": "/marketing-za-stomatologe?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-stomatologe",
+      "actual": "https://aivesti.rs/marketing-za-stomatologe"
+    },
+    {
+      "route": "/marketing-za-stomatologe?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-stomatologe",
+      "actual": "https://aivesti.rs/marketing-za-stomatologe"
+    },
+    {
+      "route": "/marketing-za-stomatologe#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-stomatologe",
+      "actual": "https://aivesti.rs/marketing-za-stomatologe"
+    },
+    {
+      "route": "/marketing-za-stomatologe#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-stomatologe",
+      "actual": "https://aivesti.rs/marketing-za-stomatologe"
+    },
+    {
+      "route": "/marketing-za-stomatologe?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-stomatologe",
+      "actual": "https://aivesti.rs/marketing-za-stomatologe"
+    },
+    {
+      "route": "/marketing-za-stomatologe?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-stomatologe",
+      "actual": "https://aivesti.rs/marketing-za-stomatologe"
+    },
+    {
+      "route": "/marketing-za-advokate",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-advokate",
+      "actual": "https://aivesti.rs/marketing-za-advokate"
+    },
+    {
+      "route": "/marketing-za-advokate",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-advokate",
+      "actual": "https://aivesti.rs/marketing-za-advokate"
+    },
+    {
+      "route": "/marketing-za-advokate/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-advokate",
+      "actual": "https://aivesti.rs/marketing-za-advokate"
+    },
+    {
+      "route": "/marketing-za-advokate/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-advokate",
+      "actual": "https://aivesti.rs/marketing-za-advokate"
+    },
+    {
+      "route": "/marketing-za-advokate?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-advokate",
+      "actual": "https://aivesti.rs/marketing-za-advokate"
+    },
+    {
+      "route": "/marketing-za-advokate?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-advokate",
+      "actual": "https://aivesti.rs/marketing-za-advokate"
+    },
+    {
+      "route": "/marketing-za-advokate#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-advokate",
+      "actual": "https://aivesti.rs/marketing-za-advokate"
+    },
+    {
+      "route": "/marketing-za-advokate#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-advokate",
+      "actual": "https://aivesti.rs/marketing-za-advokate"
+    },
+    {
+      "route": "/marketing-za-advokate?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-advokate",
+      "actual": "https://aivesti.rs/marketing-za-advokate"
+    },
+    {
+      "route": "/marketing-za-advokate?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-advokate",
+      "actual": "https://aivesti.rs/marketing-za-advokate"
+    },
+    {
+      "route": "/marketing-za-nekretnine",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-nekretnine",
+      "actual": "https://aivesti.rs/marketing-za-nekretnine"
+    },
+    {
+      "route": "/marketing-za-nekretnine",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-nekretnine",
+      "actual": "https://aivesti.rs/marketing-za-nekretnine"
+    },
+    {
+      "route": "/marketing-za-nekretnine/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-nekretnine",
+      "actual": "https://aivesti.rs/marketing-za-nekretnine"
+    },
+    {
+      "route": "/marketing-za-nekretnine/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-nekretnine",
+      "actual": "https://aivesti.rs/marketing-za-nekretnine"
+    },
+    {
+      "route": "/marketing-za-nekretnine?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-nekretnine",
+      "actual": "https://aivesti.rs/marketing-za-nekretnine"
+    },
+    {
+      "route": "/marketing-za-nekretnine?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-nekretnine",
+      "actual": "https://aivesti.rs/marketing-za-nekretnine"
+    },
+    {
+      "route": "/marketing-za-nekretnine#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-nekretnine",
+      "actual": "https://aivesti.rs/marketing-za-nekretnine"
+    },
+    {
+      "route": "/marketing-za-nekretnine#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-nekretnine",
+      "actual": "https://aivesti.rs/marketing-za-nekretnine"
+    },
+    {
+      "route": "/marketing-za-nekretnine?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-nekretnine",
+      "actual": "https://aivesti.rs/marketing-za-nekretnine"
+    },
+    {
+      "route": "/marketing-za-nekretnine?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-nekretnine",
+      "actual": "https://aivesti.rs/marketing-za-nekretnine"
+    },
+    {
+      "route": "/marketing-za-frizerske-salone",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-frizerske-salone",
+      "actual": "https://aivesti.rs/marketing-za-frizerske-salone"
+    },
+    {
+      "route": "/marketing-za-frizerske-salone",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-frizerske-salone",
+      "actual": "https://aivesti.rs/marketing-za-frizerske-salone"
+    },
+    {
+      "route": "/marketing-za-frizerske-salone/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-frizerske-salone",
+      "actual": "https://aivesti.rs/marketing-za-frizerske-salone"
+    },
+    {
+      "route": "/marketing-za-frizerske-salone/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-frizerske-salone",
+      "actual": "https://aivesti.rs/marketing-za-frizerske-salone"
+    },
+    {
+      "route": "/marketing-za-frizerske-salone?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-frizerske-salone",
+      "actual": "https://aivesti.rs/marketing-za-frizerske-salone"
+    },
+    {
+      "route": "/marketing-za-frizerske-salone?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-frizerske-salone",
+      "actual": "https://aivesti.rs/marketing-za-frizerske-salone"
+    },
+    {
+      "route": "/marketing-za-frizerske-salone#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-frizerske-salone",
+      "actual": "https://aivesti.rs/marketing-za-frizerske-salone"
+    },
+    {
+      "route": "/marketing-za-frizerske-salone#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-frizerske-salone",
+      "actual": "https://aivesti.rs/marketing-za-frizerske-salone"
+    },
+    {
+      "route": "/marketing-za-frizerske-salone?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-frizerske-salone",
+      "actual": "https://aivesti.rs/marketing-za-frizerske-salone"
+    },
+    {
+      "route": "/marketing-za-frizerske-salone?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-frizerske-salone",
+      "actual": "https://aivesti.rs/marketing-za-frizerske-salone"
+    },
+    {
+      "route": "/marketing-za-autoservise",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-autoservise",
+      "actual": "https://aivesti.rs/marketing-za-autoservise"
+    },
+    {
+      "route": "/marketing-za-autoservise",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-autoservise",
+      "actual": "https://aivesti.rs/marketing-za-autoservise"
+    },
+    {
+      "route": "/marketing-za-autoservise/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-autoservise",
+      "actual": "https://aivesti.rs/marketing-za-autoservise"
+    },
+    {
+      "route": "/marketing-za-autoservise/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-autoservise",
+      "actual": "https://aivesti.rs/marketing-za-autoservise"
+    },
+    {
+      "route": "/marketing-za-autoservise?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-autoservise",
+      "actual": "https://aivesti.rs/marketing-za-autoservise"
+    },
+    {
+      "route": "/marketing-za-autoservise?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-autoservise",
+      "actual": "https://aivesti.rs/marketing-za-autoservise"
+    },
+    {
+      "route": "/marketing-za-autoservise#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-autoservise",
+      "actual": "https://aivesti.rs/marketing-za-autoservise"
+    },
+    {
+      "route": "/marketing-za-autoservise#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-autoservise",
+      "actual": "https://aivesti.rs/marketing-za-autoservise"
+    },
+    {
+      "route": "/marketing-za-autoservise?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-autoservise",
+      "actual": "https://aivesti.rs/marketing-za-autoservise"
+    },
+    {
+      "route": "/marketing-za-autoservise?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-autoservise",
+      "actual": "https://aivesti.rs/marketing-za-autoservise"
+    },
+    {
+      "route": "/marketing-za-kozmeticke-salone",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-kozmeticke-salone",
+      "actual": "https://aivesti.rs/marketing-za-kozmeticke-salone"
+    },
+    {
+      "route": "/marketing-za-kozmeticke-salone",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-kozmeticke-salone",
+      "actual": "https://aivesti.rs/marketing-za-kozmeticke-salone"
+    },
+    {
+      "route": "/marketing-za-kozmeticke-salone/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-kozmeticke-salone",
+      "actual": "https://aivesti.rs/marketing-za-kozmeticke-salone"
+    },
+    {
+      "route": "/marketing-za-kozmeticke-salone/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-kozmeticke-salone",
+      "actual": "https://aivesti.rs/marketing-za-kozmeticke-salone"
+    },
+    {
+      "route": "/marketing-za-kozmeticke-salone?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-kozmeticke-salone",
+      "actual": "https://aivesti.rs/marketing-za-kozmeticke-salone"
+    },
+    {
+      "route": "/marketing-za-kozmeticke-salone?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-kozmeticke-salone",
+      "actual": "https://aivesti.rs/marketing-za-kozmeticke-salone"
+    },
+    {
+      "route": "/marketing-za-kozmeticke-salone#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-kozmeticke-salone",
+      "actual": "https://aivesti.rs/marketing-za-kozmeticke-salone"
+    },
+    {
+      "route": "/marketing-za-kozmeticke-salone#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-kozmeticke-salone",
+      "actual": "https://aivesti.rs/marketing-za-kozmeticke-salone"
+    },
+    {
+      "route": "/marketing-za-kozmeticke-salone?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-kozmeticke-salone",
+      "actual": "https://aivesti.rs/marketing-za-kozmeticke-salone"
+    },
+    {
+      "route": "/marketing-za-kozmeticke-salone?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-kozmeticke-salone",
+      "actual": "https://aivesti.rs/marketing-za-kozmeticke-salone"
+    },
+    {
+      "route": "/marketing-za-teretane",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-teretane",
+      "actual": "https://aivesti.rs/marketing-za-teretane"
+    },
+    {
+      "route": "/marketing-za-teretane",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-teretane",
+      "actual": "https://aivesti.rs/marketing-za-teretane"
+    },
+    {
+      "route": "/marketing-za-teretane/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-teretane",
+      "actual": "https://aivesti.rs/marketing-za-teretane"
+    },
+    {
+      "route": "/marketing-za-teretane/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-teretane",
+      "actual": "https://aivesti.rs/marketing-za-teretane"
+    },
+    {
+      "route": "/marketing-za-teretane?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-teretane",
+      "actual": "https://aivesti.rs/marketing-za-teretane"
+    },
+    {
+      "route": "/marketing-za-teretane?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-teretane",
+      "actual": "https://aivesti.rs/marketing-za-teretane"
+    },
+    {
+      "route": "/marketing-za-teretane#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-teretane",
+      "actual": "https://aivesti.rs/marketing-za-teretane"
+    },
+    {
+      "route": "/marketing-za-teretane#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-teretane",
+      "actual": "https://aivesti.rs/marketing-za-teretane"
+    },
+    {
+      "route": "/marketing-za-teretane?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-teretane",
+      "actual": "https://aivesti.rs/marketing-za-teretane"
+    },
+    {
+      "route": "/marketing-za-teretane?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-teretane",
+      "actual": "https://aivesti.rs/marketing-za-teretane"
+    },
+    {
+      "route": "/marketing-za-racunovodje",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-racunovodje",
+      "actual": "https://aivesti.rs/marketing-za-racunovodje"
+    },
+    {
+      "route": "/marketing-za-racunovodje",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-racunovodje",
+      "actual": "https://aivesti.rs/marketing-za-racunovodje"
+    },
+    {
+      "route": "/marketing-za-racunovodje/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-racunovodje",
+      "actual": "https://aivesti.rs/marketing-za-racunovodje"
+    },
+    {
+      "route": "/marketing-za-racunovodje/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-racunovodje",
+      "actual": "https://aivesti.rs/marketing-za-racunovodje"
+    },
+    {
+      "route": "/marketing-za-racunovodje?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-racunovodje",
+      "actual": "https://aivesti.rs/marketing-za-racunovodje"
+    },
+    {
+      "route": "/marketing-za-racunovodje?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-racunovodje",
+      "actual": "https://aivesti.rs/marketing-za-racunovodje"
+    },
+    {
+      "route": "/marketing-za-racunovodje#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-racunovodje",
+      "actual": "https://aivesti.rs/marketing-za-racunovodje"
+    },
+    {
+      "route": "/marketing-za-racunovodje#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-racunovodje",
+      "actual": "https://aivesti.rs/marketing-za-racunovodje"
+    },
+    {
+      "route": "/marketing-za-racunovodje?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-racunovodje",
+      "actual": "https://aivesti.rs/marketing-za-racunovodje"
+    },
+    {
+      "route": "/marketing-za-racunovodje?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-racunovodje",
+      "actual": "https://aivesti.rs/marketing-za-racunovodje"
+    },
+    {
+      "route": "/marketing-za-privatne-klinike",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-klinike",
+      "actual": "https://aivesti.rs/marketing-za-privatne-klinike"
+    },
+    {
+      "route": "/marketing-za-privatne-klinike",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-klinike",
+      "actual": "https://aivesti.rs/marketing-za-privatne-klinike"
+    },
+    {
+      "route": "/marketing-za-privatne-klinike/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-klinike",
+      "actual": "https://aivesti.rs/marketing-za-privatne-klinike"
+    },
+    {
+      "route": "/marketing-za-privatne-klinike/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-klinike",
+      "actual": "https://aivesti.rs/marketing-za-privatne-klinike"
+    },
+    {
+      "route": "/marketing-za-privatne-klinike?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-klinike",
+      "actual": "https://aivesti.rs/marketing-za-privatne-klinike"
+    },
+    {
+      "route": "/marketing-za-privatne-klinike?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-klinike",
+      "actual": "https://aivesti.rs/marketing-za-privatne-klinike"
+    },
+    {
+      "route": "/marketing-za-privatne-klinike#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-klinike",
+      "actual": "https://aivesti.rs/marketing-za-privatne-klinike"
+    },
+    {
+      "route": "/marketing-za-privatne-klinike#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-klinike",
+      "actual": "https://aivesti.rs/marketing-za-privatne-klinike"
+    },
+    {
+      "route": "/marketing-za-privatne-klinike?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-klinike",
+      "actual": "https://aivesti.rs/marketing-za-privatne-klinike"
+    },
+    {
+      "route": "/marketing-za-privatne-klinike?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-klinike",
+      "actual": "https://aivesti.rs/marketing-za-privatne-klinike"
+    },
+    {
+      "route": "/marketing-za-privatne-vrtice",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-vrtice",
+      "actual": "https://aivesti.rs/marketing-za-privatne-vrtice"
+    },
+    {
+      "route": "/marketing-za-privatne-vrtice",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-vrtice",
+      "actual": "https://aivesti.rs/marketing-za-privatne-vrtice"
+    },
+    {
+      "route": "/marketing-za-privatne-vrtice/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-vrtice",
+      "actual": "https://aivesti.rs/marketing-za-privatne-vrtice"
+    },
+    {
+      "route": "/marketing-za-privatne-vrtice/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-vrtice",
+      "actual": "https://aivesti.rs/marketing-za-privatne-vrtice"
+    },
+    {
+      "route": "/marketing-za-privatne-vrtice?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-vrtice",
+      "actual": "https://aivesti.rs/marketing-za-privatne-vrtice"
+    },
+    {
+      "route": "/marketing-za-privatne-vrtice?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-vrtice",
+      "actual": "https://aivesti.rs/marketing-za-privatne-vrtice"
+    },
+    {
+      "route": "/marketing-za-privatne-vrtice#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-vrtice",
+      "actual": "https://aivesti.rs/marketing-za-privatne-vrtice"
+    },
+    {
+      "route": "/marketing-za-privatne-vrtice#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-vrtice",
+      "actual": "https://aivesti.rs/marketing-za-privatne-vrtice"
+    },
+    {
+      "route": "/marketing-za-privatne-vrtice?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-vrtice",
+      "actual": "https://aivesti.rs/marketing-za-privatne-vrtice"
+    },
+    {
+      "route": "/marketing-za-privatne-vrtice?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-privatne-vrtice",
+      "actual": "https://aivesti.rs/marketing-za-privatne-vrtice"
+    },
+    {
+      "route": "/marketing-agencija-nis",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-nis",
+      "actual": "https://aivesti.rs/marketing-agencija-nis"
+    },
+    {
+      "route": "/marketing-agencija-nis",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-nis",
+      "actual": "https://aivesti.rs/marketing-agencija-nis"
+    },
+    {
+      "route": "/marketing-agencija-nis/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-nis",
+      "actual": "https://aivesti.rs/marketing-agencija-nis"
+    },
+    {
+      "route": "/marketing-agencija-nis/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-nis",
+      "actual": "https://aivesti.rs/marketing-agencija-nis"
+    },
+    {
+      "route": "/marketing-agencija-nis?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-nis",
+      "actual": "https://aivesti.rs/marketing-agencija-nis"
+    },
+    {
+      "route": "/marketing-agencija-nis?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-nis",
+      "actual": "https://aivesti.rs/marketing-agencija-nis"
+    },
+    {
+      "route": "/marketing-agencija-nis#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-nis",
+      "actual": "https://aivesti.rs/marketing-agencija-nis"
+    },
+    {
+      "route": "/marketing-agencija-nis#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-nis",
+      "actual": "https://aivesti.rs/marketing-agencija-nis"
+    },
+    {
+      "route": "/marketing-agencija-nis?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-nis",
+      "actual": "https://aivesti.rs/marketing-agencija-nis"
+    },
+    {
+      "route": "/marketing-agencija-nis?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-nis",
+      "actual": "https://aivesti.rs/marketing-agencija-nis"
+    },
+    {
+      "route": "/marketing-agencija-kragujevac",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kragujevac",
+      "actual": "https://aivesti.rs/marketing-agencija-kragujevac"
+    },
+    {
+      "route": "/marketing-agencija-kragujevac",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kragujevac",
+      "actual": "https://aivesti.rs/marketing-agencija-kragujevac"
+    },
+    {
+      "route": "/marketing-agencija-kragujevac/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kragujevac",
+      "actual": "https://aivesti.rs/marketing-agencija-kragujevac"
+    },
+    {
+      "route": "/marketing-agencija-kragujevac/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kragujevac",
+      "actual": "https://aivesti.rs/marketing-agencija-kragujevac"
+    },
+    {
+      "route": "/marketing-agencija-kragujevac?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kragujevac",
+      "actual": "https://aivesti.rs/marketing-agencija-kragujevac"
+    },
+    {
+      "route": "/marketing-agencija-kragujevac?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kragujevac",
+      "actual": "https://aivesti.rs/marketing-agencija-kragujevac"
+    },
+    {
+      "route": "/marketing-agencija-kragujevac#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kragujevac",
+      "actual": "https://aivesti.rs/marketing-agencija-kragujevac"
+    },
+    {
+      "route": "/marketing-agencija-kragujevac#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kragujevac",
+      "actual": "https://aivesti.rs/marketing-agencija-kragujevac"
+    },
+    {
+      "route": "/marketing-agencija-kragujevac?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kragujevac",
+      "actual": "https://aivesti.rs/marketing-agencija-kragujevac"
+    },
+    {
+      "route": "/marketing-agencija-kragujevac?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kragujevac",
+      "actual": "https://aivesti.rs/marketing-agencija-kragujevac"
+    },
+    {
+      "route": "/marketing-agencija-subotica",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-subotica",
+      "actual": "https://aivesti.rs/marketing-agencija-subotica"
+    },
+    {
+      "route": "/marketing-agencija-subotica",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-subotica",
+      "actual": "https://aivesti.rs/marketing-agencija-subotica"
+    },
+    {
+      "route": "/marketing-agencija-subotica/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-subotica",
+      "actual": "https://aivesti.rs/marketing-agencija-subotica"
+    },
+    {
+      "route": "/marketing-agencija-subotica/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-subotica",
+      "actual": "https://aivesti.rs/marketing-agencija-subotica"
+    },
+    {
+      "route": "/marketing-agencija-subotica?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-subotica",
+      "actual": "https://aivesti.rs/marketing-agencija-subotica"
+    },
+    {
+      "route": "/marketing-agencija-subotica?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-subotica",
+      "actual": "https://aivesti.rs/marketing-agencija-subotica"
+    },
+    {
+      "route": "/marketing-agencija-subotica#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-subotica",
+      "actual": "https://aivesti.rs/marketing-agencija-subotica"
+    },
+    {
+      "route": "/marketing-agencija-subotica#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-subotica",
+      "actual": "https://aivesti.rs/marketing-agencija-subotica"
+    },
+    {
+      "route": "/marketing-agencija-subotica?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-subotica",
+      "actual": "https://aivesti.rs/marketing-agencija-subotica"
+    },
+    {
+      "route": "/marketing-agencija-subotica?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-subotica",
+      "actual": "https://aivesti.rs/marketing-agencija-subotica"
+    },
+    {
+      "route": "/marketing-agencija-pancevo",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pancevo",
+      "actual": "https://aivesti.rs/marketing-agencija-pancevo"
+    },
+    {
+      "route": "/marketing-agencija-pancevo",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pancevo",
+      "actual": "https://aivesti.rs/marketing-agencija-pancevo"
+    },
+    {
+      "route": "/marketing-agencija-pancevo/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pancevo",
+      "actual": "https://aivesti.rs/marketing-agencija-pancevo"
+    },
+    {
+      "route": "/marketing-agencija-pancevo/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pancevo",
+      "actual": "https://aivesti.rs/marketing-agencija-pancevo"
+    },
+    {
+      "route": "/marketing-agencija-pancevo?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pancevo",
+      "actual": "https://aivesti.rs/marketing-agencija-pancevo"
+    },
+    {
+      "route": "/marketing-agencija-pancevo?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pancevo",
+      "actual": "https://aivesti.rs/marketing-agencija-pancevo"
+    },
+    {
+      "route": "/marketing-agencija-pancevo#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pancevo",
+      "actual": "https://aivesti.rs/marketing-agencija-pancevo"
+    },
+    {
+      "route": "/marketing-agencija-pancevo#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pancevo",
+      "actual": "https://aivesti.rs/marketing-agencija-pancevo"
+    },
+    {
+      "route": "/marketing-agencija-pancevo?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pancevo",
+      "actual": "https://aivesti.rs/marketing-agencija-pancevo"
+    },
+    {
+      "route": "/marketing-agencija-pancevo?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pancevo",
+      "actual": "https://aivesti.rs/marketing-agencija-pancevo"
+    },
+    {
+      "route": "/marketing-agencija-cacak",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-cacak",
+      "actual": "https://aivesti.rs/marketing-agencija-cacak"
+    },
+    {
+      "route": "/marketing-agencija-cacak",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-cacak",
+      "actual": "https://aivesti.rs/marketing-agencija-cacak"
+    },
+    {
+      "route": "/marketing-agencija-cacak/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-cacak",
+      "actual": "https://aivesti.rs/marketing-agencija-cacak"
+    },
+    {
+      "route": "/marketing-agencija-cacak/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-cacak",
+      "actual": "https://aivesti.rs/marketing-agencija-cacak"
+    },
+    {
+      "route": "/marketing-agencija-cacak?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-cacak",
+      "actual": "https://aivesti.rs/marketing-agencija-cacak"
+    },
+    {
+      "route": "/marketing-agencija-cacak?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-cacak",
+      "actual": "https://aivesti.rs/marketing-agencija-cacak"
+    },
+    {
+      "route": "/marketing-agencija-cacak#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-cacak",
+      "actual": "https://aivesti.rs/marketing-agencija-cacak"
+    },
+    {
+      "route": "/marketing-agencija-cacak#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-cacak",
+      "actual": "https://aivesti.rs/marketing-agencija-cacak"
+    },
+    {
+      "route": "/marketing-agencija-cacak?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-cacak",
+      "actual": "https://aivesti.rs/marketing-agencija-cacak"
+    },
+    {
+      "route": "/marketing-agencija-cacak?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-cacak",
+      "actual": "https://aivesti.rs/marketing-agencija-cacak"
+    },
+    {
+      "route": "/marketing-agencija-kraljevo",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kraljevo",
+      "actual": "https://aivesti.rs/marketing-agencija-kraljevo"
+    },
+    {
+      "route": "/marketing-agencija-kraljevo",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kraljevo",
+      "actual": "https://aivesti.rs/marketing-agencija-kraljevo"
+    },
+    {
+      "route": "/marketing-agencija-kraljevo/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kraljevo",
+      "actual": "https://aivesti.rs/marketing-agencija-kraljevo"
+    },
+    {
+      "route": "/marketing-agencija-kraljevo/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kraljevo",
+      "actual": "https://aivesti.rs/marketing-agencija-kraljevo"
+    },
+    {
+      "route": "/marketing-agencija-kraljevo?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kraljevo",
+      "actual": "https://aivesti.rs/marketing-agencija-kraljevo"
+    },
+    {
+      "route": "/marketing-agencija-kraljevo?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kraljevo",
+      "actual": "https://aivesti.rs/marketing-agencija-kraljevo"
+    },
+    {
+      "route": "/marketing-agencija-kraljevo#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kraljevo",
+      "actual": "https://aivesti.rs/marketing-agencija-kraljevo"
+    },
+    {
+      "route": "/marketing-agencija-kraljevo#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kraljevo",
+      "actual": "https://aivesti.rs/marketing-agencija-kraljevo"
+    },
+    {
+      "route": "/marketing-agencija-kraljevo?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kraljevo",
+      "actual": "https://aivesti.rs/marketing-agencija-kraljevo"
+    },
+    {
+      "route": "/marketing-agencija-kraljevo?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-kraljevo",
+      "actual": "https://aivesti.rs/marketing-agencija-kraljevo"
+    },
+    {
+      "route": "/marketing-agencija-krusevac",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-krusevac",
+      "actual": "https://aivesti.rs/marketing-agencija-krusevac"
+    },
+    {
+      "route": "/marketing-agencija-krusevac",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-krusevac",
+      "actual": "https://aivesti.rs/marketing-agencija-krusevac"
+    },
+    {
+      "route": "/marketing-agencija-krusevac/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-krusevac",
+      "actual": "https://aivesti.rs/marketing-agencija-krusevac"
+    },
+    {
+      "route": "/marketing-agencija-krusevac/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-krusevac",
+      "actual": "https://aivesti.rs/marketing-agencija-krusevac"
+    },
+    {
+      "route": "/marketing-agencija-krusevac?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-krusevac",
+      "actual": "https://aivesti.rs/marketing-agencija-krusevac"
+    },
+    {
+      "route": "/marketing-agencija-krusevac?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-krusevac",
+      "actual": "https://aivesti.rs/marketing-agencija-krusevac"
+    },
+    {
+      "route": "/marketing-agencija-krusevac#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-krusevac",
+      "actual": "https://aivesti.rs/marketing-agencija-krusevac"
+    },
+    {
+      "route": "/marketing-agencija-krusevac#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-krusevac",
+      "actual": "https://aivesti.rs/marketing-agencija-krusevac"
+    },
+    {
+      "route": "/marketing-agencija-krusevac?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-krusevac",
+      "actual": "https://aivesti.rs/marketing-agencija-krusevac"
+    },
+    {
+      "route": "/marketing-agencija-krusevac?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-krusevac",
+      "actual": "https://aivesti.rs/marketing-agencija-krusevac"
+    },
+    {
+      "route": "/marketing-agencija-leskovac",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-leskovac",
+      "actual": "https://aivesti.rs/marketing-agencija-leskovac"
+    },
+    {
+      "route": "/marketing-agencija-leskovac",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-leskovac",
+      "actual": "https://aivesti.rs/marketing-agencija-leskovac"
+    },
+    {
+      "route": "/marketing-agencija-leskovac/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-leskovac",
+      "actual": "https://aivesti.rs/marketing-agencija-leskovac"
+    },
+    {
+      "route": "/marketing-agencija-leskovac/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-leskovac",
+      "actual": "https://aivesti.rs/marketing-agencija-leskovac"
+    },
+    {
+      "route": "/marketing-agencija-leskovac?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-leskovac",
+      "actual": "https://aivesti.rs/marketing-agencija-leskovac"
+    },
+    {
+      "route": "/marketing-agencija-leskovac?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-leskovac",
+      "actual": "https://aivesti.rs/marketing-agencija-leskovac"
+    },
+    {
+      "route": "/marketing-agencija-leskovac#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-leskovac",
+      "actual": "https://aivesti.rs/marketing-agencija-leskovac"
+    },
+    {
+      "route": "/marketing-agencija-leskovac#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-leskovac",
+      "actual": "https://aivesti.rs/marketing-agencija-leskovac"
+    },
+    {
+      "route": "/marketing-agencija-leskovac?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-leskovac",
+      "actual": "https://aivesti.rs/marketing-agencija-leskovac"
+    },
+    {
+      "route": "/marketing-agencija-leskovac?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-leskovac",
+      "actual": "https://aivesti.rs/marketing-agencija-leskovac"
+    },
+    {
+      "route": "/marketing-agencija-uzice",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-uzice",
+      "actual": "https://aivesti.rs/marketing-agencija-uzice"
+    },
+    {
+      "route": "/marketing-agencija-uzice",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-uzice",
+      "actual": "https://aivesti.rs/marketing-agencija-uzice"
+    },
+    {
+      "route": "/marketing-agencija-uzice/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-uzice",
+      "actual": "https://aivesti.rs/marketing-agencija-uzice"
+    },
+    {
+      "route": "/marketing-agencija-uzice/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-uzice",
+      "actual": "https://aivesti.rs/marketing-agencija-uzice"
+    },
+    {
+      "route": "/marketing-agencija-uzice?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-uzice",
+      "actual": "https://aivesti.rs/marketing-agencija-uzice"
+    },
+    {
+      "route": "/marketing-agencija-uzice?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-uzice",
+      "actual": "https://aivesti.rs/marketing-agencija-uzice"
+    },
+    {
+      "route": "/marketing-agencija-uzice#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-uzice",
+      "actual": "https://aivesti.rs/marketing-agencija-uzice"
+    },
+    {
+      "route": "/marketing-agencija-uzice#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-uzice",
+      "actual": "https://aivesti.rs/marketing-agencija-uzice"
+    },
+    {
+      "route": "/marketing-agencija-uzice?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-uzice",
+      "actual": "https://aivesti.rs/marketing-agencija-uzice"
+    },
+    {
+      "route": "/marketing-agencija-uzice?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-uzice",
+      "actual": "https://aivesti.rs/marketing-agencija-uzice"
+    },
+    {
+      "route": "/marketing-agencija-valjevo",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-valjevo",
+      "actual": "https://aivesti.rs/marketing-agencija-valjevo"
+    },
+    {
+      "route": "/marketing-agencija-valjevo",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-valjevo",
+      "actual": "https://aivesti.rs/marketing-agencija-valjevo"
+    },
+    {
+      "route": "/marketing-agencija-valjevo/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-valjevo",
+      "actual": "https://aivesti.rs/marketing-agencija-valjevo"
+    },
+    {
+      "route": "/marketing-agencija-valjevo/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-valjevo",
+      "actual": "https://aivesti.rs/marketing-agencija-valjevo"
+    },
+    {
+      "route": "/marketing-agencija-valjevo?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-valjevo",
+      "actual": "https://aivesti.rs/marketing-agencija-valjevo"
+    },
+    {
+      "route": "/marketing-agencija-valjevo?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-valjevo",
+      "actual": "https://aivesti.rs/marketing-agencija-valjevo"
+    },
+    {
+      "route": "/marketing-agencija-valjevo#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-valjevo",
+      "actual": "https://aivesti.rs/marketing-agencija-valjevo"
+    },
+    {
+      "route": "/marketing-agencija-valjevo#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-valjevo",
+      "actual": "https://aivesti.rs/marketing-agencija-valjevo"
+    },
+    {
+      "route": "/marketing-agencija-valjevo?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-valjevo",
+      "actual": "https://aivesti.rs/marketing-agencija-valjevo"
+    },
+    {
+      "route": "/marketing-agencija-valjevo?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-valjevo",
+      "actual": "https://aivesti.rs/marketing-agencija-valjevo"
+    },
+    {
+      "route": "/marketing-agencija-novi-pazar",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-pazar",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-pazar"
+    },
+    {
+      "route": "/marketing-agencija-novi-pazar",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-pazar",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-pazar"
+    },
+    {
+      "route": "/marketing-agencija-novi-pazar/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-pazar",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-pazar"
+    },
+    {
+      "route": "/marketing-agencija-novi-pazar/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-pazar",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-pazar"
+    },
+    {
+      "route": "/marketing-agencija-novi-pazar?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-pazar",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-pazar"
+    },
+    {
+      "route": "/marketing-agencija-novi-pazar?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-pazar",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-pazar"
+    },
+    {
+      "route": "/marketing-agencija-novi-pazar#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-pazar",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-pazar"
+    },
+    {
+      "route": "/marketing-agencija-novi-pazar#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-pazar",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-pazar"
+    },
+    {
+      "route": "/marketing-agencija-novi-pazar?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-pazar",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-pazar"
+    },
+    {
+      "route": "/marketing-agencija-novi-pazar?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-novi-pazar",
+      "actual": "https://aivesti.rs/marketing-agencija-novi-pazar"
+    },
+    {
+      "route": "/marketing-agencija-sabac",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sabac",
+      "actual": "https://aivesti.rs/marketing-agencija-sabac"
+    },
+    {
+      "route": "/marketing-agencija-sabac",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sabac",
+      "actual": "https://aivesti.rs/marketing-agencija-sabac"
+    },
+    {
+      "route": "/marketing-agencija-sabac/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sabac",
+      "actual": "https://aivesti.rs/marketing-agencija-sabac"
+    },
+    {
+      "route": "/marketing-agencija-sabac/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sabac",
+      "actual": "https://aivesti.rs/marketing-agencija-sabac"
+    },
+    {
+      "route": "/marketing-agencija-sabac?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sabac",
+      "actual": "https://aivesti.rs/marketing-agencija-sabac"
+    },
+    {
+      "route": "/marketing-agencija-sabac?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sabac",
+      "actual": "https://aivesti.rs/marketing-agencija-sabac"
+    },
+    {
+      "route": "/marketing-agencija-sabac#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sabac",
+      "actual": "https://aivesti.rs/marketing-agencija-sabac"
+    },
+    {
+      "route": "/marketing-agencija-sabac#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sabac",
+      "actual": "https://aivesti.rs/marketing-agencija-sabac"
+    },
+    {
+      "route": "/marketing-agencija-sabac?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sabac",
+      "actual": "https://aivesti.rs/marketing-agencija-sabac"
+    },
+    {
+      "route": "/marketing-agencija-sabac?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sabac",
+      "actual": "https://aivesti.rs/marketing-agencija-sabac"
+    },
+    {
+      "route": "/marketing-agencija-smederevo",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-smederevo",
+      "actual": "https://aivesti.rs/marketing-agencija-smederevo"
+    },
+    {
+      "route": "/marketing-agencija-smederevo",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-smederevo",
+      "actual": "https://aivesti.rs/marketing-agencija-smederevo"
+    },
+    {
+      "route": "/marketing-agencija-smederevo/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-smederevo",
+      "actual": "https://aivesti.rs/marketing-agencija-smederevo"
+    },
+    {
+      "route": "/marketing-agencija-smederevo/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-smederevo",
+      "actual": "https://aivesti.rs/marketing-agencija-smederevo"
+    },
+    {
+      "route": "/marketing-agencija-smederevo?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-smederevo",
+      "actual": "https://aivesti.rs/marketing-agencija-smederevo"
+    },
+    {
+      "route": "/marketing-agencija-smederevo?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-smederevo",
+      "actual": "https://aivesti.rs/marketing-agencija-smederevo"
+    },
+    {
+      "route": "/marketing-agencija-smederevo#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-smederevo",
+      "actual": "https://aivesti.rs/marketing-agencija-smederevo"
+    },
+    {
+      "route": "/marketing-agencija-smederevo#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-smederevo",
+      "actual": "https://aivesti.rs/marketing-agencija-smederevo"
+    },
+    {
+      "route": "/marketing-agencija-smederevo?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-smederevo",
+      "actual": "https://aivesti.rs/marketing-agencija-smederevo"
+    },
+    {
+      "route": "/marketing-agencija-smederevo?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-smederevo",
+      "actual": "https://aivesti.rs/marketing-agencija-smederevo"
+    },
+    {
+      "route": "/marketing-agencija-sremska-mitrovica",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sremska-mitrovica",
+      "actual": "https://aivesti.rs/marketing-agencija-sremska-mitrovica"
+    },
+    {
+      "route": "/marketing-agencija-sremska-mitrovica",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sremska-mitrovica",
+      "actual": "https://aivesti.rs/marketing-agencija-sremska-mitrovica"
+    },
+    {
+      "route": "/marketing-agencija-sremska-mitrovica/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sremska-mitrovica",
+      "actual": "https://aivesti.rs/marketing-agencija-sremska-mitrovica"
+    },
+    {
+      "route": "/marketing-agencija-sremska-mitrovica/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sremska-mitrovica",
+      "actual": "https://aivesti.rs/marketing-agencija-sremska-mitrovica"
+    },
+    {
+      "route": "/marketing-agencija-sremska-mitrovica?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sremska-mitrovica",
+      "actual": "https://aivesti.rs/marketing-agencija-sremska-mitrovica"
+    },
+    {
+      "route": "/marketing-agencija-sremska-mitrovica?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sremska-mitrovica",
+      "actual": "https://aivesti.rs/marketing-agencija-sremska-mitrovica"
+    },
+    {
+      "route": "/marketing-agencija-sremska-mitrovica#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sremska-mitrovica",
+      "actual": "https://aivesti.rs/marketing-agencija-sremska-mitrovica"
+    },
+    {
+      "route": "/marketing-agencija-sremska-mitrovica#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sremska-mitrovica",
+      "actual": "https://aivesti.rs/marketing-agencija-sremska-mitrovica"
+    },
+    {
+      "route": "/marketing-agencija-sremska-mitrovica?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sremska-mitrovica",
+      "actual": "https://aivesti.rs/marketing-agencija-sremska-mitrovica"
+    },
+    {
+      "route": "/marketing-agencija-sremska-mitrovica?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sremska-mitrovica",
+      "actual": "https://aivesti.rs/marketing-agencija-sremska-mitrovica"
+    },
+    {
+      "route": "/marketing-agencija-vranje",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-vranje",
+      "actual": "https://aivesti.rs/marketing-agencija-vranje"
+    },
+    {
+      "route": "/marketing-agencija-vranje",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-vranje",
+      "actual": "https://aivesti.rs/marketing-agencija-vranje"
+    },
+    {
+      "route": "/marketing-agencija-vranje/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-vranje",
+      "actual": "https://aivesti.rs/marketing-agencija-vranje"
+    },
+    {
+      "route": "/marketing-agencija-vranje/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-vranje",
+      "actual": "https://aivesti.rs/marketing-agencija-vranje"
+    },
+    {
+      "route": "/marketing-agencija-vranje?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-vranje",
+      "actual": "https://aivesti.rs/marketing-agencija-vranje"
+    },
+    {
+      "route": "/marketing-agencija-vranje?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-vranje",
+      "actual": "https://aivesti.rs/marketing-agencija-vranje"
+    },
+    {
+      "route": "/marketing-agencija-vranje#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-vranje",
+      "actual": "https://aivesti.rs/marketing-agencija-vranje"
+    },
+    {
+      "route": "/marketing-agencija-vranje#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-vranje",
+      "actual": "https://aivesti.rs/marketing-agencija-vranje"
+    },
+    {
+      "route": "/marketing-agencija-vranje?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-vranje",
+      "actual": "https://aivesti.rs/marketing-agencija-vranje"
+    },
+    {
+      "route": "/marketing-agencija-vranje?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-vranje",
+      "actual": "https://aivesti.rs/marketing-agencija-vranje"
+    },
+    {
+      "route": "/marketing-agencija-sombor",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sombor",
+      "actual": "https://aivesti.rs/marketing-agencija-sombor"
+    },
+    {
+      "route": "/marketing-agencija-sombor",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sombor",
+      "actual": "https://aivesti.rs/marketing-agencija-sombor"
+    },
+    {
+      "route": "/marketing-agencija-sombor/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sombor",
+      "actual": "https://aivesti.rs/marketing-agencija-sombor"
+    },
+    {
+      "route": "/marketing-agencija-sombor/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sombor",
+      "actual": "https://aivesti.rs/marketing-agencija-sombor"
+    },
+    {
+      "route": "/marketing-agencija-sombor?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sombor",
+      "actual": "https://aivesti.rs/marketing-agencija-sombor"
+    },
+    {
+      "route": "/marketing-agencija-sombor?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sombor",
+      "actual": "https://aivesti.rs/marketing-agencija-sombor"
+    },
+    {
+      "route": "/marketing-agencija-sombor#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sombor",
+      "actual": "https://aivesti.rs/marketing-agencija-sombor"
+    },
+    {
+      "route": "/marketing-agencija-sombor#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sombor",
+      "actual": "https://aivesti.rs/marketing-agencija-sombor"
+    },
+    {
+      "route": "/marketing-agencija-sombor?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sombor",
+      "actual": "https://aivesti.rs/marketing-agencija-sombor"
+    },
+    {
+      "route": "/marketing-agencija-sombor?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-sombor",
+      "actual": "https://aivesti.rs/marketing-agencija-sombor"
+    },
+    {
+      "route": "/marketing-agencija-pozarevac",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pozarevac",
+      "actual": "https://aivesti.rs/marketing-agencija-pozarevac"
+    },
+    {
+      "route": "/marketing-agencija-pozarevac",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pozarevac",
+      "actual": "https://aivesti.rs/marketing-agencija-pozarevac"
+    },
+    {
+      "route": "/marketing-agencija-pozarevac/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pozarevac",
+      "actual": "https://aivesti.rs/marketing-agencija-pozarevac"
+    },
+    {
+      "route": "/marketing-agencija-pozarevac/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pozarevac",
+      "actual": "https://aivesti.rs/marketing-agencija-pozarevac"
+    },
+    {
+      "route": "/marketing-agencija-pozarevac?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pozarevac",
+      "actual": "https://aivesti.rs/marketing-agencija-pozarevac"
+    },
+    {
+      "route": "/marketing-agencija-pozarevac?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pozarevac",
+      "actual": "https://aivesti.rs/marketing-agencija-pozarevac"
+    },
+    {
+      "route": "/marketing-agencija-pozarevac#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pozarevac",
+      "actual": "https://aivesti.rs/marketing-agencija-pozarevac"
+    },
+    {
+      "route": "/marketing-agencija-pozarevac#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pozarevac",
+      "actual": "https://aivesti.rs/marketing-agencija-pozarevac"
+    },
+    {
+      "route": "/marketing-agencija-pozarevac?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pozarevac",
+      "actual": "https://aivesti.rs/marketing-agencija-pozarevac"
+    },
+    {
+      "route": "/marketing-agencija-pozarevac?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-pozarevac",
+      "actual": "https://aivesti.rs/marketing-agencija-pozarevac"
+    },
+    {
+      "route": "/marketing-agencija-jagodina",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-jagodina",
+      "actual": "https://aivesti.rs/marketing-agencija-jagodina"
+    },
+    {
+      "route": "/marketing-agencija-jagodina",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-jagodina",
+      "actual": "https://aivesti.rs/marketing-agencija-jagodina"
+    },
+    {
+      "route": "/marketing-agencija-jagodina/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-jagodina",
+      "actual": "https://aivesti.rs/marketing-agencija-jagodina"
+    },
+    {
+      "route": "/marketing-agencija-jagodina/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-jagodina",
+      "actual": "https://aivesti.rs/marketing-agencija-jagodina"
+    },
+    {
+      "route": "/marketing-agencija-jagodina?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-jagodina",
+      "actual": "https://aivesti.rs/marketing-agencija-jagodina"
+    },
+    {
+      "route": "/marketing-agencija-jagodina?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-jagodina",
+      "actual": "https://aivesti.rs/marketing-agencija-jagodina"
+    },
+    {
+      "route": "/marketing-agencija-jagodina#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-jagodina",
+      "actual": "https://aivesti.rs/marketing-agencija-jagodina"
+    },
+    {
+      "route": "/marketing-agencija-jagodina#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-jagodina",
+      "actual": "https://aivesti.rs/marketing-agencija-jagodina"
+    },
+    {
+      "route": "/marketing-agencija-jagodina?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-jagodina",
+      "actual": "https://aivesti.rs/marketing-agencija-jagodina"
+    },
+    {
+      "route": "/marketing-agencija-jagodina?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-agencija-jagodina",
+      "actual": "https://aivesti.rs/marketing-agencija-jagodina"
+    },
+    {
+      "route": "/marketing-za-hotele-i-smestaj",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-hotele-i-smestaj",
+      "actual": "https://aivesti.rs/marketing-za-hotele-i-smestaj"
+    },
+    {
+      "route": "/marketing-za-hotele-i-smestaj",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-hotele-i-smestaj",
+      "actual": "https://aivesti.rs/marketing-za-hotele-i-smestaj"
+    },
+    {
+      "route": "/marketing-za-hotele-i-smestaj/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-hotele-i-smestaj",
+      "actual": "https://aivesti.rs/marketing-za-hotele-i-smestaj"
+    },
+    {
+      "route": "/marketing-za-hotele-i-smestaj/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-hotele-i-smestaj",
+      "actual": "https://aivesti.rs/marketing-za-hotele-i-smestaj"
+    },
+    {
+      "route": "/marketing-za-hotele-i-smestaj?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-hotele-i-smestaj",
+      "actual": "https://aivesti.rs/marketing-za-hotele-i-smestaj"
+    },
+    {
+      "route": "/marketing-za-hotele-i-smestaj?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-hotele-i-smestaj",
+      "actual": "https://aivesti.rs/marketing-za-hotele-i-smestaj"
+    },
+    {
+      "route": "/marketing-za-hotele-i-smestaj#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-hotele-i-smestaj",
+      "actual": "https://aivesti.rs/marketing-za-hotele-i-smestaj"
+    },
+    {
+      "route": "/marketing-za-hotele-i-smestaj#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-hotele-i-smestaj",
+      "actual": "https://aivesti.rs/marketing-za-hotele-i-smestaj"
+    },
+    {
+      "route": "/marketing-za-hotele-i-smestaj?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-hotele-i-smestaj",
+      "actual": "https://aivesti.rs/marketing-za-hotele-i-smestaj"
+    },
+    {
+      "route": "/marketing-za-hotele-i-smestaj?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/marketing-za-hotele-i-smestaj",
+      "actual": "https://aivesti.rs/marketing-za-hotele-i-smestaj"
+    },
+    {
+      "route": "/log",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/log",
+      "actual": "https://aivesti.rs/log"
+    },
+    {
+      "route": "/log",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/log",
+      "actual": "https://aivesti.rs/log"
+    },
+    {
+      "route": "/log/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/log",
+      "actual": "https://aivesti.rs/log"
+    },
+    {
+      "route": "/log/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/log",
+      "actual": "https://aivesti.rs/log"
+    },
+    {
+      "route": "/log?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/log",
+      "actual": "https://aivesti.rs/log"
+    },
+    {
+      "route": "/log?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/log",
+      "actual": "https://aivesti.rs/log"
+    },
+    {
+      "route": "/log#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/log",
+      "actual": "https://aivesti.rs/log"
+    },
+    {
+      "route": "/log#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/log",
+      "actual": "https://aivesti.rs/log"
+    },
+    {
+      "route": "/log?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/log",
+      "actual": "https://aivesti.rs/log"
+    },
+    {
+      "route": "/log?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/log",
+      "actual": "https://aivesti.rs/log"
+    },
+    {
+      "route": "/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/blog/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026/",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026/",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026?utm_source=seo-audit&utm_medium=heartbeat",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026#faq",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026#faq",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026?ref=internal#pricing",
+      "type": "canonical-mismatch",
+      "expected": "https://platinumzenith.com/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    },
+    {
+      "route": "/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026?ref=internal#pricing",
+      "type": "og-url-mismatch",
+      "expected": "https://platinumzenith.com/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026",
+      "actual": "https://aivesti.rs/draft/openai-gpt-5-sta-znamo-i-sta-ocekivati-2026"
+    }
+  ]
 }

@@ -1,5 +1,10 @@
 {
-  "generatedAt": "2026-03-21T14:28:18.005Z",
-  "issueCount": 0,
-  "issues": []
+  "generatedAt": "2026-03-24T09:24:11.452Z",
+  "issueCount": 4,
+  "issues": [
+    "Organization: mismatch at email (client=\"aleksandar@aivesti.rs\", server=\"info@aivesti.rs\")",
+    "Organization: mismatch at contactPoint.email (client=\"aleksandar@aivesti.rs\", server=\"info@aivesti.rs\")",
+    "LocalBusiness: mismatch at email (client=\"aleksandar@aivesti.rs\", server=\"info@aivesti.rs\")",
+    "LocalBusiness: mismatch at contactPoint.email (client=\"aleksandar@aivesti.rs\", server=\"info@aivesti.rs\")"
+  ]
 }

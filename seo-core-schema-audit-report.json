@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-03-21T14:28:17.961Z",
+  "generatedAt": "2026-03-24T09:24:11.406Z",
   "checks": 2,
-  "issueCount": 0,
-  "issues": []
+  "issueCount": 6,
+  "issues": [
+    "/: ld-org-server missing canonical url",
+    "/: org contactPoint URL must be canonical site URL",
+    "/: ld-local-business-server missing canonical url",
+    "/kontakt: ld-org-server missing canonical url",
+    "/kontakt: org contactPoint URL must be canonical site URL",
+    "/kontakt: ld-local-business-server missing canonical url"
+  ]
 }

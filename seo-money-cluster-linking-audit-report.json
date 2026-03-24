@@ -1,6 +1,10 @@
 {
-  "generatedAt": "2026-03-21T14:28:16.335Z",
+  "generatedAt": "2026-03-24T09:24:10.040Z",
   "routesChecked": 3,
-  "issueCount": 0,
-  "issues": []
+  "issueCount": 3,
+  "issues": [
+    "/google-reklame-cena: missing file src/pages/GoogleReklameCenaPage.jsx",
+    "/instagram-reklame-cena: missing file src/pages/InstagramReklameCenaPage.jsx",
+    "/izrada-wordpress-sajta-cena: missing file src/pages/IzradaWordpressSajtaCenaPage.jsx"
+  ]
 }

@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-03-21T14:28:16.721Z",
+  "generatedAt": "2026-03-24T09:24:10.408Z",
   "routesChecked": 3,
-  "issueCount": 0,
-  "issues": []
+  "issueCount": 6,
+  "issues": [
+    "/marketing-agencija-beograd: canonical mismatch (expected https://platinumzenith.com/marketing-agencija-beograd, got https://aivesti.rs/marketing-agencija-beograd)",
+    "/marketing-agencija-beograd: og:url mismatch (expected https://platinumzenith.com/marketing-agencija-beograd, got https://aivesti.rs/marketing-agencija-beograd)",
+    "/marketing-agencija-zrenjanin: canonical mismatch (expected https://platinumzenith.com/marketing-agencija-zrenjanin, got https://aivesti.rs/marketing-agencija-zrenjanin)",
+    "/marketing-agencija-zrenjanin: og:url mismatch (expected https://platinumzenith.com/marketing-agencija-zrenjanin, got https://aivesti.rs/marketing-agencija-zrenjanin)",
+    "/marketing-agencija-novi-sad: canonical mismatch (expected https://platinumzenith.com/marketing-agencija-novi-sad, got https://aivesti.rs/marketing-agencija-novi-sad)",
+    "/marketing-agencija-novi-sad: og:url mismatch (expected https://platinumzenith.com/marketing-agencija-novi-sad, got https://aivesti.rs/marketing-agencija-novi-sad)"
+  ]
 }

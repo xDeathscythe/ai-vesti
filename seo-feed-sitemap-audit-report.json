@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-03-21T14:28:16.802Z",
-  "publicBlogPosts": 219,
-  "sitemapUrls": 285,
-  "rssItems": 219,
-  "issueCount": 0,
-  "issues": []
+  "generatedAt": "2026-03-24T09:24:10.479Z",
+  "publicBlogPosts": 4,
+  "sitemapUrls": 70,
+  "rssItems": 4,
+  "issueCount": 1,
+  "issues": [
+    "index.html missing RSS discovery <link rel=\"alternate\">"
+  ]
 }
